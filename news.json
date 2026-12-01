@@ -1,17 +1,17 @@
 {
-  "checked": "2026-11-30T03:31:50+00:00",
+  "checked": "2026-12-01T10:57:50+00:00",
   "feeds": {
     "gn-comelec-registration": {
       "ok": true,
-      "entries": 27
+      "entries": 25
     },
     "gn-registered-voters": {
       "ok": true,
       "entries": 8
     },
     "gn-2028-president": {
-      "ok": false,
-      "error": "HTTP Error 429: Too Many Requests"
+      "ok": true,
+      "entries": 29
     },
     "gn-2028-vp": {
       "ok": true,
@@ -19,11 +19,11 @@
     },
     "gn-2028-senate": {
       "ok": true,
-      "entries": 15
+      "entries": 36
     },
     "gn-surveys": {
       "ok": true,
-      "entries": 12
+      "entries": 11
     },
     "gn-impeachment": {
       "ok": true,
@@ -47,10 +47,407 @@
     },
     "sunstar": {
       "ok": true,
-      "entries": 3
+      "entries": 13
     }
   },
   "items": [
+    {
+      "id": "99957829e4b9",
+      "title": "Vice Ganda lands 24th in Tangere poll on possible 2028 Senate candidates",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmZScExUemRZMWlqaFRERmF4cUtoblF3VWZtdm5iQWxfN2tZckNiT0p4YlNhVnFXamE3VGhVcnMwMGdnU1REYjhPbnlHLU5OMi1rT0Jsd2FReTVNWjB5d1lIZUMxQTV2dlVJUE5SNU95c2hIOTB0N3FpVTg1YUFlZDlpUWZJdVM3Z3kxb0E1czZxc0FqSnphdnE2dWVDWkxySXZlcmdOTV9MWkdrYk9fTA?oc=5",
+      "publisher": "The Global Filipino Magazine",
+      "date": "2026-12-01",
+      "topics": [
+        "survey"
+      ],
+      "people": [],
+      "feed": "gn-surveys",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "5e2c3906a77f",
+      "title": "LIVE UPDATES: VP Sara Duterte Impeachment Trial (December 1, 2026)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGdTYVB2d0FfS1RmSHFXVkpIZDZNYmkxU1FZaHh6cnd6cGNsUnJhaVk0bjA5eDZBUEp2Wk5vYjVXVDBxVDNxNWpvbzVQN01VbnltNnY2cGp0c2xwMTZWZ0NKMl9Sc0lGS0RDTXJfZE5fT0M5a3U1czRxZWt4OTBteEEyc19kWGdwZlVDYVJCUnhNNmt0SXJXLXczZ0hMZmhkUmdaTkZCV3lESVdUWUc1OVQ1cHlwczR1SEZV?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "a1d863dcc7d4",
+      "title": "GMA News. . Senate President Sherwin Gatchalian said the Senate is prepared for all possible scenarios when Vice President Sara Duterte takes the witness stand in her impeachment trial on Friday, Dec. 4, 2026. #VPonTrial | via Joseph Morong/GMA News",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdldsUC1oSU1za0JVQjZSekhRcGE2Nk1VVFR1YXZQN2MyZ3JfNmZzcFRzbG44d0lFMDhLOWJOWUhTeFZvZzFqUm4wLWY1Wkk5MEJ5cjg5WDJHWmxjOEdPb3N6aGdQWEFwUC00cjNBWXFZY3hqZWxOVDFVdUMwV2gzSWFDZjJlaU9CaGkxdkZtaXVpRGNHbmlLeXd2TjBONXg3bjV0SzVxUzJaWVd4WU91NXoyY0E5T0dfTXFGM3BIb3JEbXkyX3lBYlRiQXladVhHeVVHSw?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "376685facbdc",
+      "title": "VP Duterte’s testimony may be stricken off if cross exam skipped–Tongol",
+      "url": "https://newsinfo.inquirer.net/2350291/vp-dutertes-testimony-may-be-stricken-off-if-cross-exam-skipped-tongol",
+      "publisher": "Inquirer",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "inquirer",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "4641f5831059",
+      "title": "BoC exec: No physical inspection conducted on Cale88’s shipments",
+      "url": "https://newsinfo.inquirer.net/2350251/boc-exec-no-physical-inspection-conducted-on-cale88s-shipments",
+      "publisher": "Inquirer",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "inquirer",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "df310266c75e",
+      "title": "No physical inspection of Cale88 exports – VP defense witness",
+      "url": "https://newsinfo.inquirer.net/2350234/no-physical-inspection-of-cale88-exports-vp-defense-witness",
+      "publisher": "Inquirer",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [],
+      "feed": "inquirer",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "5aaf7a6cd620",
+      "title": "Ortega doubts VP will clearly respond: ‘Expect circus if you get clowns’",
+      "url": "https://newsinfo.inquirer.net/2350185/ortega-doubts-vp-will-clearly-respond-expect-circus-if-you-get-clowns",
+      "publisher": "Inquirer",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "inquirer",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "3c9a2dd68103",
+      "title": "Defense won’t say if Duterte is last witness in her impeachment trial",
+      "url": "https://newsinfo.inquirer.net/2350170/defense-wont-say-if-duterte-is-last-witness-in-her-impeachment-trial",
+      "publisher": "Inquirer",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "inquirer",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "d3bbc7936d72",
+      "title": "Abante, Comelec official face falsification complaint before Ombudsman",
+      "url": "https://newsinfo.inquirer.net/2350152/abante-comelec-official-face-falsification-complaint-before-ombudsman",
+      "publisher": "Inquirer",
+      "date": "2026-12-01",
+      "topics": [
+        "comelec"
+      ],
+      "people": [],
+      "feed": "inquirer",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "67112e2e52e7",
+      "title": "Defense told: Concerns due to Cale88’s Chinese remittances not in raps",
+      "url": "https://newsinfo.inquirer.net/2350149/defense-told-concerns-due-to-cale88s-chinese-remittances-not-in-raps",
+      "publisher": "Inquirer",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "inquirer",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "8b2339c1b118",
+      "title": "Erwin Tulfo to ask VP Sara if allegations against her are true or not",
+      "url": "https://newsinfo.inquirer.net/2350077/erwin-tulfo-to-ask-vp-sara-if-allegations-against-her-are-true-or-not",
+      "publisher": "Inquirer",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte",
+        "erwin-tulfo"
+      ],
+      "feed": "inquirer",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "b6499b7b50a2",
+      "title": "VP camp focusing on Cale88 to create air of legitimacy, says prosecution",
+      "url": "https://newsinfo.inquirer.net/2350040/vp-camp-focusing-on-cale88-to-create-air-of-legitimacy-says-prosecution",
+      "publisher": "Inquirer",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "inquirer",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "d90efa45718e",
+      "title": "AFP: VP’s security a top priority amid impeachment trial",
+      "url": "https://newsinfo.inquirer.net/2350033/fwd-afp-vps-security-a-top-priority-amid-impeachment-trial",
+      "publisher": "Inquirer",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "inquirer",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "0a56918cbeb6",
+      "title": "Scripted? Raffy Tulfo questions Cale88 orderly warehouse photos",
+      "url": "https://newsinfo.inquirer.net/2350023/scripted-raffy-tulfo-questions-cale88-orderly-warehouse-photos",
+      "publisher": "Inquirer",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte",
+        "raffy-tulfo"
+      ],
+      "feed": "inquirer",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "8aaa7189b795",
+      "title": "Sara Duterte ready to take questions from prosecution, says spox Panelo",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1011313/sara-duterte-ready-to-take-questions-from-prosecution-says-spox-panelo/story/",
+      "publisher": "GMA News",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gma-nation",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "f309565a7614",
+      "title": "No threats monitored for Sara Duterte's appearance in impeachment trial -- PNP",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1011308/no-threats-monitored-for-sara-duterte-s-appearance-in-impeachment-trial-pnp/story/",
+      "publisher": "GMA News",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gma-nation",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "9b47778cb0c9",
+      "title": "Senate prepares for rallies ahead of Sara Duterte's testimony in impeachment trial",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1011304/senate-prepares-for-rallies-ahead-of-sara-duterte-s-testimony-in-impeachment-trial/story/",
+      "publisher": "GMA News",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gma-nation",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "e6be42de7615",
+      "title": "Defense rejects Sara Duterte ‘walkout’ speculations",
+      "url": "https://www.rappler.com/philippines/defense-rejects-sara-duterte-walkout-speculations/",
+      "publisher": "Rappler",
+      "date": "2026-12-01",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "rappler",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "8b9d6647db9f",
+      "title": "Comelec-NIR keeps voter registration going through holidays By Mary Judaline Flores Partlow DUMAGUETE CITY – The Commission on Elections-Negros Island Region (Comelec-NIR) will continue its satellite registration activities in villages and shopping m",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORmstY3hNRDdqNlhOa09YanlvNFRtNXRSSnVJc0k1cy1YQjl0a21fYmMxMmhwelhmQldyXzMxcnJYa2lhekRpNGctaVN0ejd3Ni1JZDhUM2RpWVgtcVRXWjNNMmVPQU5OeUpoSmVUeVY2eUdQYU5fMjJYUFV0dnE2Q0tHS016dldQdC1pdERnT2ZiSDFsR2xZSjhHdzc2TXlKVDdxSlV6TU81Uy1kN2dFMHB5UG56OGVQdnRLbTNXb2pqbm9zQmtjRzBpaExVU1Y4NUk1Tg?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-11-30",
+      "topics": [
+        "registration",
+        "comelec"
+      ],
+      "people": [],
+      "feed": "gn-comelec-registration",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "feb743969066",
+      "title": "Haley: ‘I’m not running’ in 2028",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQ016dzJOdEU1SXp0M2VPdHNUQlpBeld1VVVteXhVVGpJUFE0aGtOQXdfZlZIUUt0V0UzRjhEU04ybGZ4UFpTX0JlWndaUFZveGx2a1FiM215MFZzMExRSXFDOW9BQdIBa0FVX3lxTE94X3drRF9TT0F3TFl2U1ZtSElKYXNaN09MTTFiZm9rWWFGSU14WlFtTHc4UFJuOE1hNnF4V2lJeFlJT1lMUkoxZVNwSFJ4ZjYyYWozUjZRTmtFSDFPSFVKWHlvcEhfLVduZlN3?oc=5",
+      "publisher": "WGN Radio 720",
+      "date": "2026-11-30",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-president",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "db91f896cb6d",
+      "title": "MANILA, Philippines — Former senator Manny Pacquiao posted the biggest gain in the November senatorial preference survey, climbing three places to fifth as Davao City Mayor Sebastian Duterte retained his lead in the 2028 Senate race, the latest Tangere",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa0RudDRkc1JESjlrUnRIWGNieHJHazNJd0llaWx4Q0lnYkpQZFlldTd2Z045VzhpY0xWbXYyTDBZMUdWX1lvc0o1UENoUF9rczZMb2NwWndRVzc1dmVyUkUwY2k3ZU9sNk5OTHNVcERycGlCLUZPdXAxMlRBM0dxT0FtNWRZM2FnMlp0Wm10dWxOb1I1amNyVVJ0djVseU9UaEVyNnNVa2l2U2FaUXBfRVdpc0sxZGJoVTlVejJ3?oc=5",
+      "publisher": "LinkedIn",
+      "date": "2026-11-30",
+      "topics": [
+        "survey"
+      ],
+      "people": [
+        "manny-pacquiao"
+      ],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "53237ffc2f7d",
+      "title": "PNP boosts security for VP Sara impeachment testimony By Christopher Lloyd T. Caliwan MANILA – The Philippine National Police (PNP) has heightened security preparations around the Senate complex in Pasay City following confirmation that Vice Preside",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa2tXeHh6ZXh6dTJCd0dGVUJ4YXdzWWJuUFZyOWJpa2tWMElvX2hnU3pvRGxGdEpGYWlrQ1lKQ2dkeTB2SDVFM3R6VzZvM05wVm9YWjZDemhDUjFuSnU1MFRIVmh2cG1OODI1SWg2MnZZX0tQNnFraVQ0cDYyS3BvQWVncnh1emVXejhpUXhreGg0R3d0NTJZRjVMY2dPT29yOC0tb2l0VkJoTzVEVlZfNC13MWthVHFXUTZFWjNDaDVIbFZpSWlNWGFZSGdZd3VEUU95cg?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-11-30",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [],
+      "feed": "gn-impeachment",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "156f8c5dc93f",
+      "title": "WATCH: Palace Press Officer Claire Castro on Monday (Nov. 30, 2026) says Vice President Sara Duterte’s reported plan to attend her impeachment proceedings on Dec. 4 is only fitting, while hoping she would follow through on her announcement and that it",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTV9zLUlqbVdUTlVMT0RMcTl6UjZodFl2X2J0OTY0ZXhSWHMzVGFDY0Z3ajg3cGpLZ3Fwc01YbXFrb0RjcTZUbExJUlVsUXpoaE0zNkpHTDdRZm1kMDEyVmJWMDY4WElVTmk5WnQ3NmUzZ21OYlJzVkVTTFp2UlMyV0hXTmRpaVBCQ2hfVS1qRms5R1RTeTlGVG1kQlZiR0hvMnlaQmIxTHhxN04xM2lCQmMzdWRkenZENXRmeHo0ZGctRGFCY3RZMk1JWVlkNWZXYzlXdA?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-11-30",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "c42c60c0cec8",
+      "title": "THE Philippine National Police (PNP) heightened its security readiness around the Senate complex in Pasay City following confirmation that Vice President Sara Duterte would testify in her own impeachment trial. FULL STORY: https://www.sunstar.com.ph/ma",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQTXZnQWNhN2FOSFlxc05EQVhEWXdKdFhoT0Y1RmdpS3JQdmEtX29iV3lpREtUMGl2TGZIYU1iQlpoVUNqRHo2dmlENjB6LWdlYlB4N05xZWx2SVRpNFNKMkJOeTNwSExMRnNlNkdKYWQ1VGhfaGx0bUVUUVUwalVESDV3aktTQ05NSVdhYUE2bmxVQVVtN00yMGQ5eFRjemEzblBFUGlMSHdlak1VdEFhS3praHdpSUx5emlVNkwyb0VQQ3piaTBMSmt5MGU2VzdZR29UOXBJckROTzRaeEZscQ?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-11-30",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "89b5cc1557d8",
+      "title": "VICE President Sara Duterte will take the witness stand in her impeachment trial on Friday, December 4, 2026. FULL STORY: https://www.sunstar.com.ph/manila/sara-duterte-to-take-witness-stand-in-impeachment-trial #AllYouNeedToKnow",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVkw4bXdZeTJ3WDNzZExDb2toTUMzdE0xTjAxZ0ZvR01xTHhpTlJqQnNtc192UjE5Z2t1UzlhSFdvbW53bWl5YWhKbFQzeGgwOEp6M3Z5bER3Vzk3UFdOZnVvN0l6QlpvalhnZ2V1cVk5MnU3TGJabU82ZFdHTEQ4d19Sc0l6WjVjUlpDTkpEenFaVUdBdWhOWWMxS0swUGZzNVhwY1FweFl4d284ZVVEdU1CU2VCS3QxS3dZS0R5SFdyQ0stQXRHUzV3RFhLS0ZFWGxrZl8wTGRoWjh4RWw4?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-11-30",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "eafb5bb3d133",
+      "title": "All I Want for Christmas Is a Verdict: Chiz Escudero Wants End to Sara Duterte Impeachment Trial",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVmRrX3NzbWVoY2hWQllDVGp1RzZLU0s3eFRCbEdPUGJObUF0ZDVFdDhMT1JyLTBhRDVWbnl2ZTlKMm1WRzl2Zk5RRnE2ZGlvS2FrYzE0dUQwdE1YX1dMVDN2ZXJGa2x4Qi1wTWwtVllNa0kwYkdvZVotc1BVRTI1S01WSmE1NWxYQW42R2xrZENQdVRXckhqVU1IVHZMQl9RLXphbHFnZFZWMVhtRnhBNGFPNjhOdlF4bHJGWg?oc=5",
+      "publisher": "Politiko.com.ph",
+      "date": "2026-11-30",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte",
+        "chiz-escudero"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "24f026da8729",
+      "title": "Sara Duterte to face Senate court as impeachment trial turns to her testimony",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0J1NjlrTHp4d0Zqc3QwTVhtNmdWdEtreU9mcU12b2pCcnd4ZTdrQ3Z3enlybHNRTWtMcWoxWm51cmlaNUdtWEdzQXV1dFdYZG5UWGNlUGxZcWJmNkVmUzlkdlZObTJ6cmhBT0RjSkJUc1VINHVhOGNkMXVTUWdENktJemN5amhFM2FqWE1OMVYxRDJFWmV4TDUzMTZlOWs?oc=5",
+      "publisher": "NewsLine Philippines",
+      "date": "2026-11-30",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
     {
       "id": "34c9de20a4c0",
       "title": "PNP preps security for Sara Duterte’s Dec. 4 impeachment testimony",
@@ -155,6 +552,49 @@
       ],
       "feed": "rappler",
       "found": "2026-11-30T03:31:50+00:00"
+    },
+    {
+      "id": "07cafa4c40ed",
+      "title": "Philippine Vice-President Sara Duterte to testify in impeachment trial next week",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMnJ3RDFQV3Y0UUx5bHFjdTNEeV85ZWNicHVQNUJzSlNFQU9PaTlhb3lGX0w0XzZQX2JsZDZJTlBLS1BtcVJtbTlIT2NFUkdmQUtSU3NndFJfV2ZaOHF4MmxJU3VTTWxSbk1LV2NtUVhLR3BhSV9Bc0w3cmlaOHVFMm1FMWlhcWQyRms2Z3B3V3pwTjBsSUx5RWVwLVFmbElCbVd0c3BLOTRvcVpkOHk3QUxB?oc=5",
+      "publisher": "联合早报",
+      "date": "2026-11-29",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-2028-president",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "8723bf221444",
+      "title": "Philippine VP Sara Duterte to Testify in Impeachment Trial",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdGVpVjB4UWlPbE91ZndJalFyX3dHODVoNGVkNVlfeHprMmE3X1FQdWtocmwwZjhEX3BnUWw1WWJ2dUNqLWtyeElhcnEzSjNTRkFLMVJGTGFZRGtyVHJpc0RZUlNvOGU0eVk5S0ptaFNlMW5DUmd1NWRzYTY3VkJIUDI5WWpiQkx1bml3cGo2Q21XZnZhOHgyOFZiNVJWY090MFJoTWhZWlpUUQ?oc=5",
+      "publisher": "Newsmax",
+      "date": "2026-11-29",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-2028-president",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
+      "id": "30bb0f245739",
+      "title": "‘I’m Not Running’: Nikki Haley Bows Out of 2028 Race — Says GOP Shouldn’t ‘Want to Go Back to the Days Before Trump’",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWmFral9wMzRiY29Hek9fUzlZZlhKSEE2TThrYS1EQk5MSmt5OGtFSkRIQjdSdG1qTVNPZnJTQUJEZTMyWEFacGFaeGZmYXRCNFI0bkRWMU5sb04wTTBpMHB4VmFNdEk5SnhFenk2VnVEYmU1Mm5uVUpqTng5SWVTSUNMMmlJZS1aY3V2WmktMWRaSlZzbUF5STR0MEowbmthOHNPbm1wTWpueGZSME5XZ3hveDdYZXJyMWFlTU9mOS11OWs3Zld3SWhEYXpFMmd3Rll6c28tcV9tR2E1Qk90eF9meVgwbUFOSHRtcDRTT1BoTXBWQlZBYw?oc=5",
+      "publisher": "NewsBreak: Local News & Alerts",
+      "date": "2026-11-29",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-01T10:57:50+00:00"
     },
     {
       "id": "3b436ab4850c",
@@ -310,6 +750,19 @@
       "found": "2026-11-30T03:31:50+00:00"
     },
     {
+      "id": "d7f9d0cef65f",
+      "title": "Comelec assures clean, honest 2028 elections amid cheating concerns",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOalBXRWJ1LUwxRm8wSjkwV1VLYmhTdkd5MW51aGxvWnRJNHB2a1VteU1OMFNIYmxPQmJHMk9PZWhsZ1hLZXkybUZLMXZQVkQwOE9HakZPZnRuOEtTNkhBeFA1blJxVTFJOWN0Q1dZbDlXLXlxTE90NEFZTzFxUDJRRzJYNG95UUxpYm1pMllMOWVpd0ExWl8wbktHOFJLQ3ow?oc=5",
+      "publisher": "Inquirer.net",
+      "date": "2026-11-28",
+      "topics": [
+        "comelec"
+      ],
+      "people": [],
+      "feed": "gn-2028-president",
+      "found": "2026-12-01T10:57:50+00:00"
+    },
+    {
       "id": "83535a9aca00",
       "title": "Vice President Sara Duterte said she won’t be campaigning for any senatorial aspirant in 2028. https://tinyurl.com/2ww4eh8x | via ONE News",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLWRYXzJySVBha3dHUjR3VHNDT1A3WnBuZW1PUS1VUjNEaWdxY0x0MklyMzlxbmk0cm1EZWdtVjBJSGlSMmxOeHJIbXFhZXREd3dwal9mbFhENnYzM3g0TEg5V1FPN29xSlZuUnJodk4tbWJCWEFZY1lNX3R5ZlhjMnQ1dnB5YmhYVW5PcGdQTkxBcDkxalh5NEk3T2ZsekFYeEhVc2luOEZkeXluLWJKWmdZSzZjd1FHRmZicGdnUmlBdHo4WEI3bEVqbHJOX3h1aC1qdjhGcmRiWWM0?oc=5",
@@ -425,6 +878,19 @@
       ],
       "feed": "philstar-headlines",
       "found": "2026-11-28T03:58:49+00:00"
+    },
+    {
+      "id": "31f3169d95de",
+      "title": "Kapunan urges opposition to field single 2028 bet against potential ‘Baste-Panelo’ tandem",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM0lKU1QxX0l6aXlDWlc0MWpiblA1TlRrTS1KVzlYN0VnbkZxOG1qZklBeUNRdDFKUFdVRmYzb054RmhVQ2VBUEE0dG1Mbmp6ZU1kZ19WMlpDVUxDWm5lUFVibmVvWFlreExqTkRlek1xMDlUVTlLTXg1LUYtT3FYdnktT2w2NlJMWnRDR3NHR2tyY09vOXZab2QyUlpPZVlEWFVVdHpfYXp1dkhReTlISTVR?oc=5",
+      "publisher": "Politiko.com.ph",
+      "date": "2026-11-27",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-vp",
+      "found": "2026-12-01T10:57:50+00:00"
     },
     {
       "id": "fb799774c97c",
@@ -1454,6 +1920,21 @@
       "people": [],
       "feed": "gn-comelec-registration",
       "found": "2026-11-23T02:53:50+00:00"
+    },
+    {
+      "id": "7ecff0ccb29b",
+      "title": "Sara Duterte’s defense tells the impeachment court she will testify on Dec. 4",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGUtbnNaeDhQVzNGLVpiVlJDaFpCXzdHZENaRmd4ZlBRR2FlbGM0UTg0RE9RX1htakdLYXp4RFNrR0JuOU9DNjM1TjFZanVFN3lpVnRVanRQbVMyTHEtQUZLaDcxWk0tME80Wk44R1FmYXRXRjdzRWtZbTJoTk9uTDFPQVZjUQ?oc=5",
+      "publisher": "astig.ph",
+      "date": "2026-11-22",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-01T10:57:50+00:00"
     },
     {
       "id": "476b99105dcd",
@@ -3110,463 +3591,6 @@
       "people": [],
       "feed": "gn-comelec-registration",
       "found": "2026-11-15T01:58:53+00:00"
-    },
-    {
-      "id": "bef995a85a6f",
-      "title": "Comelec: Political parties’ registration for 2028 polls deadline set Dec. 18",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdTBmcUpNV045Ry1SamFJWmhIckprN1YxNUdCZFhqdXhlcjJKQ1RzenR4amIwVl9NZ2l2b0VjM04wWUV6YkFsRi1ySlZBckdfQ0dTOENMMGZpaXJUcWZNVGZTSkhQanc1RU15a2RsVnJpc2FGNE0tcEYxZUNxX3M2T2VOQjRESHA3TnNMQkFkYV9OSmNpZmdWaEwzc04waEszYXA3LQ?oc=5",
-      "publisher": "thechronicle.com.ph",
-      "date": "2026-11-14",
-      "topics": [
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-11-15T01:58:53+00:00"
-    },
-    {
-      "id": "4eaac5322ca6",
-      "title": "JD Vance weighs dropping 2028 presidential bid after GOP midterm losses: Report",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMnFMbklnaVpQbVpqTkVxMjR4U0tsNmVXN3NkMWllSXdjU1FyekpTUjdiUjBXQlltR0lFZUdtMWNnbWpZSm5ZYzJhbWdiMmEzRWZFdzdORWVFcUluUi1nVFZTNjlSbVZINXpxOUIwNjI1cm5FOGJLS1pGRW40Znphdm1hMTVTTmtHQ3AtVjY1bjdXS1dqYWo4RnBMcHBzbHBsZ3ltcUJWeDJoMTI3NThIM25sUnp0dDNZa3MzMDFvcDFLZw?oc=5",
-      "publisher": "Big News Network.com",
-      "date": "2026-11-14",
-      "topics": [
-        "candidacy"
-      ],
-      "people": [],
-      "feed": "gn-2028-president",
-      "found": "2026-11-15T01:58:53+00:00"
-    },
-    {
-      "id": "5cf142cc9e58",
-      "title": "'Parang hindi na talaga!' Trillanes believes Leni Robredo serious about skipping 2028 presidential race",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWEtzNmlLU2M5NVl2T0lUZkE1MHd3STB6OGFLY3ZuM1dRWFZLeUEzTWlITVQyWVFmWS1RRFlyZnhRT2w3bFRyMjdNa2tLNU5iSnBIT3U0RUhHaUJBWTJvdFhXaFliblRJYzd2MG5RWV9OSVAwOFhNMncxckdjcC1MekZpQUtUYzVrM21MbDRtbzExd29MdEVEaWo2clREazJ5YmhIWVRmNTlCZWVmaWRfaGh0WVB1bk84Yk1rdWRlTzZrUlU?oc=5",
-      "publisher": "Politiko.com.ph",
-      "date": "2026-11-14",
-      "topics": [],
-      "people": [
-        "leni-robredo"
-      ],
-      "feed": "gn-2028-senate",
-      "found": "2026-11-15T01:58:53+00:00"
-    },
-    {
-      "id": "e53b89fb5afb",
-      "title": "OCTA Research denies its 2028 election surveys were rigged to favor Leni Robredo",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1c1U1ZSTk1UQTVWQk9EdGZpbjQ5NUZmZm1EdHJ1OXBRMlBnN1JBRXVwaF9NY21UdUg2WDA0RnNaUkt6eXBZZGlJS3BFQ216cEN3MWprSjhVaXp5bVdJNWw5SXdHNWRUNXhOLURXelVSNG9RY2hqTFJSUmRteks0b2k4NGVZZ21lUmJNTDM2WThrNHVUWlJOMjk5RVJNUHpmbGZySXFtQ3pvbGloVzNURWlXUjJTLVA3Z0Jz?oc=5",
-      "publisher": "The Global Filipino Magazine",
-      "date": "2026-11-14",
-      "topics": [
-        "survey"
-      ],
-      "people": [
-        "leni-robredo"
-      ],
-      "feed": "gn-surveys",
-      "found": "2026-11-15T01:58:53+00:00"
-    },
-    {
-      "id": "f66c9acebad0",
-      "title": "‘Comelec can set new BSKE date without new law’",
-      "url": "https://www.philstar.com/headlines/2026/11/14/2570004/comelec-can-set-new-bske-date-without-new-law",
-      "publisher": "Philstar",
-      "date": "2026-11-14",
-      "topics": [
-        "comelec"
-      ],
-      "people": [],
-      "feed": "philstar-headlines",
-      "found": "2026-11-14T02:30:02+00:00"
-    },
-    {
-      "id": "b7e09da971fa",
-      "title": "Luistro: Defense testimony ‘self-destructive’ on VP investments",
-      "url": "https://www.philstar.com/headlines/2026/11/14/2570005/luistro-defense-testimony-self-destructive-vp-investments",
-      "publisher": "Philstar",
-      "date": "2026-11-14",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "philstar-headlines",
-      "found": "2026-11-14T02:30:02+00:00"
-    },
-    {
-      "id": "f3949cc1f274",
-      "title": "Prosecution miss? Pia Cayetano hits questioning on support for sports",
-      "url": "https://www.rappler.com/newsbreak/inside-track/prosecution-miss-pia-cayetano-hits-questioning-support-sports/",
-      "publisher": "Rappler",
-      "date": "2026-11-14",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "rappler",
-      "found": "2026-11-14T02:30:02+00:00"
-    },
-    {
-      "id": "00983cd15439",
-      "title": "Comelec cannot set new poll date for postponed barangay polls — Garcia",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTXI1b0V0d0RmWnFrQzVrbE95c2FvZTJYanZZT1lCU1VPdllyRGp0QUJVeFY4dmdqTnl1ZTBNbXpIQmYybGo1MmJtcmdrS1ByWkFmSGlKU0g5aHBQRThqSU1LR2dxbzdINzc2VGNVbkwteHA3RE5DX25KcWNIYzNXZTI4Qk5oNURGZzJrUHVlaURiN045QUdQaWpJVGlmUnp6cHdwMFB4NHo1OXRxdjRnY1lqWWlqb1VoWlB3UQ?oc=5",
-      "publisher": "ABS-CBN",
-      "date": "2026-11-13",
-      "topics": [
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-11-20T03:28:13+00:00"
-    },
-    {
-      "id": "d0b35e8688f1",
-      "title": "Prosecution hopes for Sara Duterte impeachment verdict before Christmas",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeS1LWGtKSmkxTGZVVEpjQlpxRk5KX2ZIQmZmd1BHMnVtdEduZU9UVEdZRldkMzhWV2V1NFB6aDN3d3BJVS11RlQ1dG9UQmxFakpLWjZnZ2I5MmVuTmpZWjRpUzVnTm5zd016T1BSVkNuTnNNdEFsdVptcThFdjV4b3BTVHIwTXExUlFlY2R0WHpyWFhjR1BaSmk1bTlSWmtoWHlqUFBHdjdYSjlzQWdVNEh1Q0xRdnFZdEdyMWZRVzFvZmxxZkxUVUktVzPSAdIBQVVfeXFMTmJXaVRBOW9rT1g0ZmxEWTBtdDczM3R5Q1BCQmxHWWNmeHpXQzR3VmFSLTNEeF82eDVxeEhZLVItSmFfUTBjN1FqVlRqV0o5c1lJaXYzZzVTa1JCVF8wbURXZ1Q3U3FfRlJoNUplVlZfam1fV1dTQ2wtV1J0WDJZWXh6X2dJU1NwbnY3Y1h4MTVzRGlibldCSzYwc2ZDVXV1bUM3Q0pNc1F5N1BNc1Q4SXBlcXlQWDhLRnp3ZS1USEhGd3g5bV9kWnFnWFdKQ29IREZ3?oc=5",
-      "publisher": "The Manila Times",
-      "date": "2026-11-13",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-11-18T03:44:28+00:00"
-    },
-    {
-      "id": "72c302fab104",
-      "title": "📢 𝟐𝟎𝟐𝟖 𝐍𝐀𝐓𝐈𝐎𝐍𝐀𝐋 𝐀𝐍𝐃 𝐋𝐎𝐂𝐀𝐋 𝐄𝐋𝐄𝐂𝐓𝐈𝐎𝐍𝐒 | 𝟑𝟓 𝐝𝐚𝐲𝐬 𝐭𝐨 𝐠𝐨 𝐛𝐞𝐟𝐨𝐫𝐞 𝐭𝐡𝐞 𝐝𝐞𝐚𝐝𝐥𝐢𝐧𝐞 𝐭𝐨 𝐟𝐢𝐥𝐞 𝐩𝐞𝐭𝐢𝐭𝐢𝐨𝐧 𝐟𝐨𝐫 𝐫𝐞𝐠𝐢𝐬𝐭𝐫𝐚𝐭𝐢𝐨𝐧 𝐨𝐟 𝐩𝐨𝐥𝐢𝐭𝐢𝐜𝐚𝐥 𝐩𝐚𝐫𝐭𝐢𝐞𝐬 The Commission on Elections (COMELEC) reminds all concerned politic",
-      "url": "https://news.google.com/rss/articles/CBMikglBVV95cUxNaTNBcnNVbEhZQ3AyNlRMYnV2R2RJZjVMYVZuVnQ3Vy0zREQ3QmFjRE1qOC1KZ0RaLUFBQmMxMjNvbUxvNlZaVlNpdTNHVzlOR2ROdm1reE1ORUc0ZnlMT2preEdFQ1EwOW9Dbks1bGE2a2wxWWFQRHVqTUxwdl85bnhCTFFKWlpMVU1weDVpZGhkYUNmWWJjaHVNYTM2dWU4TUhXNXZSMmVPVlNCNEV6NUxpQ2ZTeXdldlppMnNqTjBNUFVFdmhBN25CYzVDbGdqNHVfNWpCNWY3QkF2TGV3Y3BveTluWVFZZk51MWU5N2c1dWU3c2pWbjB0c0FOUkRuQU14M0VXQnRyam9sbHhLcVplYU9QUW1GbDdJdHZ1QVV1UHJTclk3OE52by00aG5TNy1nSnBDdWg1S3BPTUtjMk1LWk1QQ0pBRm5tbTB0dUhVRkxHaUJ5ajRwQTRsX3NTUVNJWGl4OTRvWWR5LXl0YTdjeEplNnAxTEJJY1AxLVF3M0ZuSE1GaWVXR3l5a3cxX3lLNEpfUHJnVkpqc0JnNFduZkpFY3hPc3ZOekROZFdZdzRCRTd6eGRaZzBObk9NV3pDczRNdlJPYVhlc3dTNXVuTDdvZ09zdmJmTXhXTkk5QUFUaHFZWnE2V1FQcWlYSTBfaDlZQ2pfb1pINl91VFBwUHBucmxxZUFBZGU3WWU3VDlRdzNSWkE0bk5BRkR4SWVDNGo5c0NaNkNFbkRsLUtkb0xuUEJWVTJoVFpEYXJFWnh4QWtDMnU4d3JNV2ttVzVuV1NrTDcxUTBKYldZRmo5M0RDSkdVdjZCc005R1ZqQUk5SHNRRnYxc05YUjlZX2hMUDBtamdvLWJRUHJxV1NjcWtwelhxeVJEMDN2QklTbzE0UW5nQ1dZcTF3ZXltekJBYXAwQW5JeUpKdGVSY1RHeFBLdjU1M1AtMlRDSU05dVM1Q1JUd2VZNlJxWWdreEh4ajdOSXA1TmhRLXRrcFBxSEpjbEdvR1IzZXlYV3VkOVFBbl9KczVxWF9ZT1dQY1pKV3U1M2lPZHRKdmpKQ0NIeG1wNjNhSnZjSGtWRV9CTllTZW02azZtc3lZbjVDMk94UHg4YWRNMFJCQkMtQUgwYTVmMy1GbzRucG9PN2xZNDRVcDBzLXF0b0VoWDVmMUstR09mX2pLRHlndS1tTlR1cVVsTUJNeE1wM3ZqcHRXZTA3Z2xsWnVnb2tHOGdZaWxDQ19iRW1oV2twUHUyZThxN3FFYVVjOFdtMkhMbS1NVWdkcHA5Y1hyNi1BXzVsSzRGeUhtYjUzTV9LN1diZXRpemw1STNHNVRuM0FyYXhEUE9TRm5MZXFYamNEQkVhSXhqMFRkeGxISThOSkMxQlk3OXNVOEw1c0puZUVfTUhrSlUxaDNwZldEVlc0WVpfQWdPc2JtZVYyTV83eFFCMDFUMS1hRzJIaGgyRThkcDMwRUlUQkdoSXI0OGNaZ2FLNVJMMkJYekFKbnNkWWx1OWtyWUNqN29sWmkzZDdhVWdVSEg1UlktQ2VtZDJZRUt6b0E?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-11-13",
-      "topics": [
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-11-16T02:14:41+00:00"
-    },
-    {
-      "id": "369c6a8a3421",
-      "title": "Van Hollen drops presidential ambition: ‘I’m not running in 2028’",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWN4T0VrZTN3cGJGdjZHYlBobEpKWHBHb2g3S3ROUkdlMWdRQ1FOdU5OXzgxVTFsQ3VyaTVodTV6ZVRybVFESTB2dDlRNGNWVjJBMi1uYjZFd1htaGhwNG5ORTlGcWpoMFNob0E2SE5GLWJBMXJXR1RGN3d0NGpqRzVjZ0tRNVNVOGc?oc=5",
-      "publisher": "Baltimore Sun",
-      "date": "2026-11-13",
-      "topics": [
-        "candidacy"
-      ],
-      "people": [],
-      "feed": "gn-2028-president",
-      "found": "2026-11-15T01:58:53+00:00"
-    },
-    {
-      "id": "d193fadc00fe",
-      "title": "Comelec targets 150K new voters in NIR",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fMDVBd3NjZU9oR05XVmcwYzNfXzA5c3p2cVdUd0RlY0NfS3JQaEVrV29pQW5yVUdEelRPdzMxdlJINzdhSkxrQTVvWXA2ZXRqcllBdzk4cW5CNGhKYkVJM3puTWtzem5aeUZFc192OWlTVFZE?oc=5",
-      "publisher": "Negros Now Daily",
-      "date": "2026-11-13",
-      "topics": [
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-11-14T02:30:02+00:00"
-    },
-    {
-      "id": "4a9984b45657",
-      "title": "Philippine VP Duterte Drops Bank Witnesses for Impeachment Trial",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcGZlakE3QjNURHEyYlNnOTYxenRhSGM4N3VDZ1QxamJiUEg4SzRDMXhJWEpDWTZPNzVmZ2szUnc1dHdNR1doU1VPM3MxWndVQXFzanljbmhGUktRVmpGWVhKcjI4YTUxSUNJRGg5d3UtRzJOa2VtVjNISWE3ZjRtZHpXYWtVaFhJUl9ka1pCU01FNHdCOTJZaTM1NWh3MThTUlRIQWItUGN4eG9mcGFBd3BsbEJQTnFPY1E?oc=5",
-      "publisher": "Bloomberg",
-      "date": "2026-11-13",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-impeachment",
-      "found": "2026-11-14T02:30:02+00:00"
-    },
-    {
-      "id": "6d8f8afe3e2e",
-      "title": "Luistro hopes Duterte impeachment trial ends with a verdict before Christmas",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQejZ3TEpIU2gxUC1vOWhwS2c0Z2lzNEg2QjVTb1RrYUxNWVI3RUphY1ZKTnBseUJPOVhidHAtdGtwYzVwWHFILTVwcElVODZ0WjJHRWRqdGZjc3Z6SGc5dWx1QnMxcXdmQ1JOSmNuZjRCbVlPNUU3d3ZRbzFSelVRdENfcE9wekN3ai1zTnJReF8wM1RPZnhfQ1FndXdoWlRHWmk4ejFRVlNzb3BzUzY4ZTBRV3dlQQ?oc=5",
-      "publisher": "The Global Filipino Magazine",
-      "date": "2026-11-13",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-impeachment",
-      "found": "2026-11-14T02:30:02+00:00"
-    },
-    {
-      "id": "c64ce9af615c",
-      "title": "Sara Duterte defense seen to end presentation within November: What's next?",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1009433/sara-duterte-defense-seen-to-end-presentation-within-november-what-next/story/",
-      "publisher": "GMA News",
-      "date": "2026-11-13",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gma-nation",
-      "found": "2026-11-14T02:30:02+00:00"
-    },
-    {
-      "id": "0bd0e87df098",
-      "title": "House prosecutors dismiss Sara Duterte defense evidence as 'watusi,' not 'kwitis'",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1009416/house-prosecutors-dismiss-sara-duterte-defense-evidence-as-watusi-not-kwitis/story/",
-      "publisher": "GMA News",
-      "date": "2026-11-13",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gma-nation",
-      "found": "2026-11-14T02:30:02+00:00"
-    },
-    {
-      "id": "bb4ba1aa0529",
-      "title": "VP team drops 16 bank execs from witness list",
-      "url": "https://newsinfo.inquirer.net/2340553/vp-team-drops-16-bank-execs-from-witness-list",
-      "publisher": "Inquirer",
-      "date": "2026-11-13",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "inquirer",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "0d5f93d223fe",
-      "title": "Padilla dares impeachment trial prosecutors to investigate his expenses",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1009342/padilla-dares-impeachment-trial-prosecutors-to-investigate-his-expenses/story/",
-      "publisher": "GMA News",
-      "date": "2026-11-13",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "robin-padilla"
-      ],
-      "feed": "gma-nation",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "6d7b8bd1dd1e",
-      "title": "Sara Duterte impeachment trial Day 43: Mans Carpio's spending scrutinized, 'BP Inday' shows up",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1009341/sara-duterte-impeachment-trial-day-42-mans-carpio-s-spending-scrutinized-bp-inday-shows-up/story/",
-      "publisher": "GMA News",
-      "date": "2026-11-13",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gma-nation",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "e3aaf436f5c1",
-      "title": "‘Resetting BSKE no longer in Comelec’s hands’",
-      "url": "https://www.philstar.com/headlines/2026/11/13/2569805/resetting-bske-no-longer-comelecs-hands",
-      "publisher": "Philstar",
-      "date": "2026-11-13",
-      "topics": [
-        "comelec"
-      ],
-      "people": [],
-      "feed": "philstar-headlines",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "01f9a19822dc",
-      "title": "Comelec chief inspects voter registration at Luneta on final day of special registration",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3pmd0pqakpKcHFwNU4zVnRWcVAxTzlGZmo0RGsxT0k4Uko5bzRLT2pvckdBakVtSmxFb0lPYUI1R1NjQVdaRzAxYV9TY0hnLVZueC1fYS0zSG1LS2xPeGVCUFcydTd0b1c2YUFhSnY1RnYwU0h0OXhCYlRrSVVoRERZaDNLQ0lkUFBZZjZrQzNxQWtXSkxJUFVQakRsT1ZzdUtKRXVqME1FdGhvdnZRcDh4ODFTTHZi?oc=5",
-      "publisher": "DZRH",
-      "date": "2026-11-12",
-      "topics": [
-        "registration",
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-11-24T06:08:33+00:00"
-    },
-    {
-      "id": "338c8fe085c8",
-      "title": "Poll shows JD Vance, Marco Rubio, Ossoff, Buttigieg favored for 2028 US elections",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlMm0yQUgxX085N2VFd05mQVJkOGZ3Z29hclVsUk1KUXFmX0dfYjBfWVlrbmxVMlBTU0lENURXaFdqNnhzMnFtTzJ6LXl6OVZwVkgzUF9XejJMaUtIaW9seFVkTVY?oc=5",
-      "publisher": "The Jerusalem Post",
-      "date": "2026-11-12",
-      "topics": [
-        "survey"
-      ],
-      "people": [],
-      "feed": "gn-2028-senate",
-      "found": "2026-11-24T06:08:33+00:00"
-    },
-    {
-      "id": "c7d83d646d46",
-      "title": "COMELEC targets 5% voter increase in Negros Island Region for 2028 polls",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2VxVjhxMXZ3MHNfRFpfMzJvS1Zab3RLNnJ1MVhjM2ZxQXRkN0h3TXNfekVFQjlDZmE0aFQ2N3JWRVNjSGhndkFoZ0RyeC1IdTM2OHJaZE5yaWV5bmRTVC1vdWJWVTRTNzI2VzhVMFhYMjRTcEZucHAtQkxWcG50UnhQVDZhVE1WQ1VURWlLTTh2dnc2aElmX3A4dnJmY1hz0gGmAUFVX3lxTFBzQm85QlJWOGxGTnBNR1FWNWttY2dHUU5Yak1kX2JLRlZZejFWNlZuLUk1T2FrME5EbU5IZGE2cmlZSHhVOXl2dFJTN3dGLTRMb2JmU0RtNlBXakxyemZLNS12dlNCakVfel91M2c2c1lrY2VTaXFhSEUyd0FrSEJJMUFieHBISUJ0dVF2cW0xSWRPWGFLVk5pdUdvVllfTEYxREkwdlE?oc=5",
-      "publisher": "Digicast Negros",
-      "date": "2026-11-12",
-      "topics": [
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-11-20T03:28:13+00:00"
-    },
-    {
-      "id": "b5e948cf40f9",
-      "title": "Escudero cautions senator-judges against intimidating witnesses By Wilnard Bacelonia MANILA – Senate impeachment court Presiding Officer Francis Escudero on Thursday reminded senator-judges and lawyers to exercise restraint in questioning witnesses,",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdWlFQVVvaWVfZ0pJVE9ZeXFlbXBiWjJKZDFzdk9KcW1jSmQ5Vlp2a09ZV2N6aW91ejktdElwWWtGXzU1M3FaalNOeHlDVmI3RXFsMW9acGoyZlhhZ3AwYlVWdXFra3g5UDMxS3ZIWFh0YzlvTFdtdXNYdTJRc3FaUXRiUWZBeTQ5LS1WY1FMVWZfMXlwT083Q3dnb0liWWJpem1rbTRjYm9zZ21GRVMxZ2dkOHpNR1hxZEZ3cC1CQ0t6a2swblk5WDNpSDZ6UUFUOUs0eQ?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-11-12",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-impeachment",
-      "found": "2026-11-14T02:30:02+00:00"
-    },
-    {
-      "id": "c44cb429b445",
-      "title": "Comelec eyes exceeding 3-million voter registration target",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFQ2Sk1WOWRPbFYwOUtaUml4emQ0N210RXl2N1luYnhxbEJObFZxdTZHMGV3S1VQUzFfd2NyUVpHaXdwcVRkdVBYd2JkZjVtU0YtZ21VUXFKdzZoTVZ1XzZtN1M1TUdCdlZPVFVWcENUb1VqYV91dUZEcmtUX2FhM3RYZEc2ZnpDVWhnV2pmR0NFT3RNd2c?oc=5",
-      "publisher": "Inquirer.net",
-      "date": "2026-11-12",
-      "topics": [
-        "registration",
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "77fde87b20d7",
-      "title": "COMELEC records 37,000 voter registrants on first day of registration for 2028 polls",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPa3RNY296UTlyTHA1NWozX3pVRVNPVjZVX0V1NFdkLVgyTU01STN1OG1JR2F6WE5nSDAwd3h2RkZRb2dNTUZVbE90SGtUTVl5Qk1kNjZGT1dKNURSOWRzUXNhTDZ4b3I3T01lcS0zYUxGd2VEbTdMYldMaHpaWlJPcGs0WkgtcHUyc0JyaVFNS3ZkNEFfSk9CMkFZVm1KY1BSWVNGMnkyVGhmOUJKS3k1dHBB?oc=5",
-      "publisher": "DZRH",
-      "date": "2026-11-12",
-      "topics": [
-        "registration",
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "b2cd37e432c2",
-      "title": "Comelec chair: Put voter registration machines on ground floor for accessibility",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQkdsa2tTVFJZN2wtYlVfeGJGQ3l0aU5EdmZVdzBOc2NGVHg3bHd0c2h2OVNSdU1XSzljTEdwZWVZdDBGUTByUmFkcXdONC0wZGlZZEJEdmw2OTRZMGppVlVhTkZ3TUQwN3dPT1JSSGVDamw2eG9LYVpBcDlDR01WRWNGQm55UndPa3BZcXRYMnh0UmVrRV9aQWkwOUVnYTZmWi01eS1ROTFJaEg0WDFRaFdCc0pDMTN3ZUNzQzlyZUxRZmxrZEV1YWdhVQ?oc=5",
-      "publisher": "ABS-CBN",
-      "date": "2026-11-12",
-      "topics": [
-        "registration",
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "bbcb33b926c3",
-      "title": "Comelec expects 5% increase in Negros Island Region voters",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ2RpZno2OXpaczEwcVZ3czZNQV9Jb0RsUUQ5VHFva0RDeDV4SFBxeVF6V0tGX0lfWVlpWGdEalIwRFYybHBHVzRLYnc4U25lcjNiRjVvaEZQN3hNVlVmQ1kxMGsxSTVlMmdFblAzRDhQQXlBMVR6WWdpbWlsaDF6emZGOWNDUWxiQTQ1eGZpcUZ5VXd3?oc=5",
-      "publisher": "Inquirer.net",
-      "date": "2026-11-12",
-      "topics": [
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "4335a389fed3",
-      "title": "Voter registration program eyed for expansion to more municipalities",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQX2JleTJOemg5U0xVQ09rMUltdkgyMDE2UTRFVzJGZWxkQWF0OFpUMzUzeC1MRW1LSjRWOG1NUWcweUIwWlEzRGZBZjgtUFR2LVJ3T3Q2eHk1aWMxb3ZJNnpYTXZrSG5OSTRCc3hpa0JycVpJYXVzVERDcHhlVTU5eE5SbVlMX0lfejdia2N4N2Z0UElfSXo0OTc1R01VQUVtbkVj?oc=5",
-      "publisher": "Inquirer.net",
-      "date": "2026-11-12",
-      "topics": [
-        "registration"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "483c65fec083",
-      "title": "DAY 43 HIGHLIGHTS: VP SARA DUTERTE'S IMPEACHMENT TRIAL The 43rd day of the impeachment trial of Vice President Sara Duterte lasted less than three hours, but it did not make the proceedings any less intense. Senate impeachment court presiding",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPd3MtcS1iSktXeEhJSXNSVXM2ZU9zYWJybS1PQVVxLVZEaGZRZUxfVUNyQldkSUsxcW1EWFJDdmpnZ3hvLXdnTzBIRGI4RlU3V1lWR3BlOUhSM2VlUmZId18zZjc0N1B3bHRJcFl3Sk1UcERXR0h6OW9GQjlFNTZudTZuQUJnQ05FTnFLS3ctVlJ1SGhtY1pXQ1dNX3BDY016Q2JFdlotQnZlVkY1Ni1hY094enhnQjJQV01zemJnajZsak5WNUFOQ2M4R3htZWJySnk4?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-11-12",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "2941fb9263c9",
-      "title": "Defense panel holds a press briefing after Day 43 of Vice President Sara Duterte's impeachment trial on Thursday, November 12, 2026. LIVE: https://youtube.com/live/ptFmrGmJOVM?feature=share",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMWxSSnJpdGw3X1cxYWtjN3VTU1NNeHhmbVRPUHZkUFlSYml2VzRxQnprenVhQXM0TVBfcmFfNG9VQlhIdE0wWGxEcTE5b0w0bWhvazFCLWJTUlRubHd2bzBJODB0QTZ1ME9IZ0F1OEVFbDlZZlgtYmRUS1J0QlhfRE5OVTdFVjA2OXNaRXhJemRNQzRHQkQ2TUxucmc2U2xtb0QzbXRWQmpWWUkzYmlUM0h0QlFSY1JVZVl6dVRmaXJBNmx0NlNTWVoyOVhmNkpDR2pja2N2d2ZEUGdJ?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-11-12",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "6219defd173d",
-      "title": "Garcia: Poll converting Naga into HUC ‘will not be a walk in the park’",
-      "url": "https://newsinfo.inquirer.net/2340508/garcia-poll-converting-naga-into-huc-will-not-be-a-walk-in-the-park",
-      "publisher": "Inquirer",
-      "date": "2026-11-12",
-      "topics": [
-        "comelec"
-      ],
-      "people": [],
-      "feed": "inquirer",
-      "found": "2026-11-13T02:40:43+00:00"
-    },
-    {
-      "id": "997c7777f686",
-      "title": "Highlights: Day 43 of Sara Duterte impeachment trial | Nov. 12, 2026",
-      "url": "https://newsinfo.inquirer.net/2340500/highlights-day-43-of-sara-duterte-impeachment-trial-nov-12-2026",
-      "publisher": "Inquirer",
-      "date": "2026-11-12",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "inquirer",
-      "found": "2026-11-13T02:40:43+00:00"
     }
   ]
 }
