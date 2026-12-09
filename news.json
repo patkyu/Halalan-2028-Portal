@@ -1,33 +1,33 @@
 {
-  "checked": "2026-12-08T07:45:40+00:00",
+  "checked": "2026-12-09T06:49:06+00:00",
   "feeds": {
     "gn-comelec-registration": {
       "ok": true,
-      "entries": 9
+      "entries": 7
     },
     "gn-registered-voters": {
       "ok": true,
       "entries": 7
     },
     "gn-2028-president": {
-      "ok": true,
-      "entries": 45
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "gn-2028-vp": {
       "ok": true,
-      "entries": 11
+      "entries": 14
     },
     "gn-2028-senate": {
       "ok": true,
-      "entries": 45
+      "entries": 42
     },
     "gn-surveys": {
       "ok": true,
-      "entries": 12
+      "entries": 11
     },
     "gn-impeachment": {
-      "ok": true,
-      "entries": 100
+      "ok": false,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "inquirer": {
       "ok": true,
@@ -47,10 +47,281 @@
     },
     "sunstar": {
       "ok": true,
-      "entries": 7
+      "entries": 15
     }
   },
   "items": [
+    {
+      "id": "9d16df1db034",
+      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
+      "publisher": "AP News",
+      "date": "2026-12-09",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "96ae9a25e1b0",
+      "title": "Ocasio-Cortez announces 2028 run for Schumer’s seat in New York",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNnU2bjlvOWl4bnR4NEZGalNXZ1JZcENCdXJIQXRfanVvbEFNeUloTVJvRHAzelNyOHdRdzVDOExIbGRLUEZmUGZSTEc4OE0zM0RkXzBMS0VQTERkVHM2Nmd3Q01pTUhnRW5sR0dxc2R6eVA2YS1yQkVXN2xVd3JoakdPbnpZeWZad1A2OTNma0Z5YUxobVJjaldCcjZKdE1ZUFlFa25zY0Z2ajUxX1dRbGJ2ZFl0ejh0Z0pxQ3hGNjVITHg1LUxWQXZTVWs4SHp1YWxpOTFMaEFQUHpnRjZydGxCQzlSOWNrOW1jTjZoWkY3VzktX25Ucm9hbw?oc=5",
+      "publisher": "Decatur Daily",
+      "date": "2026-12-09",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "c4173b020152",
+      "title": "AOC Senate Bid Upends Progressives' 2028 Plans",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOenJLUTNlLWw5TmlIb2F3S0RUcFBRTlVsbENjLVRmUkpYaFhTSGZoR1hONkE4Tk5iM2RUdWZteVJTbGl0MjlNLWJ6Z2ZJa2ZVeW5NLXFSVGpjU3M5OXF5UGk4bElmNmdjbUhYSF90enJEalhoZUYyNmI1dGZSZ2QwQlhWUy1pdGZyLWdOVlNBQ28zZkZUTVJ5N3BORElRTDQ?oc=5",
+      "publisher": "Newsmax",
+      "date": "2026-12-09",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "c5abf23c23be",
+      "title": "Sara Duterte leads Robredo by 15 points in 2028 presidential matchup – survey",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYWFVeUZmcGJUR1Uzd2pMdlZaVVVUSjhlNHBtTGlXTTZPcUlRdW1jNTFYbTFtOHlHQWMwWDlPY1RFMVlZM0NuMGVZWGRFTTJLemxiWUZ6bENDYzYwZFRUU29vd1BIdEZnRkpnUkZuWUd4Sl9VVUEweE9nbVFyVGV1WUdQU2JXSVBzUTlTc244UjVOWTRtdTBxRGhZOS1TMENCUWYxejlBbks0RElZeE5nbW5RVXMxMl9WUC1VVXFTcmxxM0gzQmfSAcsBQVVfeXFMTlMybTRXajJEMzJ6c3VMdFF2WWJoTDF0eUdOX3oyUjF3TG9Dd01fckZCZUVubzBHc294LTBEbWFEMkhfc1dpZDBDQ2hCQmhFa2dMZUcyUlVxdm81TFFkMHFxS296ZEZYYXd3REdJcFYwY0t0QU1fTHJEaFFiTjMtOHRwVVBCQ1U2SEtHUXFGQnBvRmpvTjQtb2JuNUZyUkkwRDRrQlZTNk1pMlh3QjhJSjRhWm5idzRCcXVoUmd6ZlpEVUxJNGRSVWFwNTg?oc=5",
+      "publisher": "The Manila Times",
+      "date": "2026-12-09",
+      "topics": [
+        "survey"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-surveys",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "4ebd9c28d991",
+      "title": "Robredo rules out 2028 bid again, says decision ‘not impulsive’",
+      "url": "https://newsinfo.inquirer.net/2354869/robredo-rules-out-2028-bid-again-says-decision-not-impulsive",
+      "publisher": "Inquirer",
+      "date": "2026-12-09",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [
+        "leni-robredo"
+      ],
+      "feed": "inquirer",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "448963c7f211",
+      "title": "Trillanes to sue Padilla over bribery allegation",
+      "url": "https://newsinfo.inquirer.net/2354570/trillanes-to-sue-padilla-over-bribery-allegation",
+      "publisher": "Inquirer",
+      "date": "2026-12-09",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [],
+      "feed": "inquirer",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "cf13ef353e2e",
+      "title": "Senators deny alleged P3-B offer to influence vote in Sara Duterte trial",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012092/senators-deny-alleged-p3-b-offer-to-influence-vote-in-sara-duterte-trial/story/",
+      "publisher": "GMA News",
+      "date": "2026-12-09",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gma-nation",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "2dbbea4ed901",
+      "title": "Trillanes files ethics complaint vs Robin Padilla over P50-M bribery claim",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012078/trillanes-files-ethics-complaint-vs-robin-padilla-over-p50-m-bribery-claim/story/",
+      "publisher": "GMA News",
+      "date": "2026-12-09",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "robin-padilla",
+        "antonio-trillanes"
+      ],
+      "feed": "gma-nation",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "d797983ad373",
+      "title": "Impeachment court spox denies P3B offered per senator to influence verdict vote",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1012077/impeachment-court-spox-denies-p3b-offered-per-senator-to-influence-verdict-vote/story/",
+      "publisher": "GMA News",
+      "date": "2026-12-09",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gma-nation",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "219e6b6fe822",
+      "title": "Trillanes files ethics complaint vs Padilla",
+      "url": "https://www.rappler.com/philippines/trillanes-files-ethics-complaint-vs-padilla/",
+      "publisher": "Rappler",
+      "date": "2026-12-09",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [],
+      "feed": "rappler",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "cbe2d73f625b",
+      "title": "Senate impeachment court dismisses claims of P3-B bribe offer to senator-judges",
+      "url": "https://www.sunstar.com.ph/manila/senate-impeachment-court-dismisses-claims-of-p3-b-bribe-offer-to-senator-judges",
+      "publisher": "SunStar",
+      "date": "2026-12-09",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [],
+      "feed": "sunstar",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "50afd93cfd90",
+      "title": "Ocasio-Cortez announces 2028 US Senate campaign to replace Schumer",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWnNEdjNhVVZ4aXN1cURkOUYtdW1NZG1ld2VmTW5OQTNuYkpycUNqZlFyT0xqSHlrRHRMNXEyQ0tCNnBRZlo4b1RHTHR2RlotbWVqS0hPT3BxcWZSMks5RWJXMlNiSTlhQWpiMTl0LWtqNnp3dF83VWQ0UmktY2VaUFpXZHhKYzRSY3lhRFFwUUZBaHZsanpnQjF3N3JqejFCSjlHcXdDMNIBrAFBVV95cUxQWktVMFNOU25aOWp3UXBKbF8yZjYtMlMxUXJuSTZUVUFIVTRJVXJaY3ZuUFdfdXY1OUpQRGhWdnY2OWtrX3dzWnoxbVQ0VHctSFcwT01zS0pRSXVpWWNXU2VxMjZBV1FBRjdlV0lsWGhkOGFqX1JOS29kbklQQURBQVd6bm9hS1c4clVjRnloV0JmT3N6anZhXzA3bm0wTFdsamtURGhTZmxZWExS?oc=5",
+      "publisher": "Inquirer.net",
+      "date": "2026-12-08",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "138eeb7db4e8",
+      "title": "Alexandria Ocasio-Cortez Announces Her Run for Chuck Schumer’s Senate Seat in 2028",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaXIzTG1VZnpRQUFQWjNSeGVHM2ZOWF96WlNyb1Rtc0JBWldoOFh1d3hnOEJFdmF0M0lIQ1Z6R0xFY3BaS1FzVzlGMHBENy10aGxMRndSaXJMZ0NMejZQR2hOVVpabG14d2RVU3pPV1NlelViekE0X2lOMmp5QkFTcG5fT08?oc=5",
+      "publisher": "Vogue",
+      "date": "2026-12-08",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "9d0e58e5aa3a",
+      "title": "Democrat Alexandria Ocasio-Cortez announces run for US Senate in 2028",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjUEdqSTIxeWQtTTZjLXgxTElfVWFlYnBRajVBcUhpcGlRUU5QbmpuMnFTdE41UjQ1SDA2TUJUSlFUUllnOW1aVEZ6VHFfcGRhdGxJXzlFeWU?oc=5",
+      "publisher": "TRT World",
+      "date": "2026-12-08",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "e9aa9b679478",
+      "title": "AOC announces run for US Senate in 2028, passing on a White House run",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KTW5aXy1iY1o0YjdzcmRPdnpSbDI4VUUzNW9qRmZCZEtOd3IwNVB0QlRLcUhuUTFaaExuV1pzYUwzNU9HOVV1WDVCV05uMzVCY3ZpRWluUmlORGg3c01xSzhVN0IxTFU?oc=5",
+      "publisher": "Reuters",
+      "date": "2026-12-08",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "db0e81a286fd",
+      "title": "Alexandria Ocasio-Cortez announces run for Senate seat in 2028",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakxWVjZiLVRObzFFODZpSV9Xd3N5cmZhNFl2bWo2WmVRSFd4QVRocVVzTVBpRXRvYWpBdlFsRnpDNXdtdUdNQm1mNl9JOG4zaXRnU3VyUFlJV2dIbjNGOTFQazkweml0dmZrdXVLZXBSbDF3NUh4NU1tQ0EzZTNHR1haMXJjNHFfWC1nMTQ3YnN2VWRDRU5IYUtCMm0?oc=5",
+      "publisher": "The National",
+      "date": "2026-12-08",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "32aad049e845",
+      "title": "Ocasio-Cortez announces 2028 Senate run to replace Schumer",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOTnQxSlFQU09VWkdxTS1nc1dqWTU4MEZpa01xV0tIX1pjZ0xXOUpnMlBSM3JTcmNuU2VHSnBkcUtTUHRTd0xsSlRuSm1TOGlWMjhCdG5mZzdYNG1Cc2dDUUliRGNxWFNuZFZDWndQUnM5NHo5RzgyS3ZfWkUwNTNOTVJ5a1otTjBSRW40TWs3M3AwMGJpVTd4Ym1NY2NPdloyUEp5VzRwVTJhUTNjU2QyWmhEUDRyQkJvbzJiNG1Dd1E0OFJyU2s0Z3JONWRkMVVsVXhRMVZpanBpbEk?oc=5",
+      "publisher": "KTEN",
+      "date": "2026-12-08",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "06fa367286af",
+      "title": "Ocasio-Cortez will run for Senate in 2028, forgoing a presidential bid",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNWRXYkhXZnpUN2t5XzQzLV9sTXFuQ3JoRjBQZ2tqQXNPdkZwS0xfczdYUUlTZlZGWFkxLVF2dlp5NTJJbWJ6anlzLVJ5bFBfQ1o4LU9CTENSMnR3VGQtVjM3VU5SOVhCX1c2eC1DM2RkUXJkcFgtOTVELUVFSk10aUpzdEluckRWZHgtRkd3S2laU1NPQkVlc2lMVzV0OEthX3V2WEJ1Vk9idFJqODBLVlJCZGVQNk11Q21WYWdNZHBxVWYzRjZ1ai15X3lrVVQ3dWNSSnpLMjlVMmZmVjY0?oc=5",
+      "publisher": "San Francisco Examiner",
+      "date": "2026-12-08",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "d678fdc116c1",
+      "title": "The Latest: Rep. Alexandria Ocasio-Cortez announces 2028 campaign to replace Sen. Schumer",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNNWFHa25pUXNyTTMtVm1FZ1d3UFNmM2pMX2w4UnVRR3F2OVN3N2wtdEJrTVpzMWtSNlJSb2FaRi1OWXZYeFhVdFJYTFF0RWp5dlBQN2ZpUXI5dEZvVzBCNWI1N2tsakdfUHJYUzBaRFU1TG1wajJYVGVLNHBkaFFqd3FySGFHRGVPRE9VYXMweW94bTQ5TzZBQnctNVFWYkFZRVZxekU3aXlNZzR5cUJwalNxX1RCdU5TTkE5UWJiT3pmcWd3Q3pEVDJXTFEyWW5UVlBOZnEtc29BYjJOQ09ZTWhJNzZSb3NRQmNXV2VOV0J4bmJwS0dJV3RpQ01TbDJXWWZBLU11b3IwR3A4Tm9lVVdB?oc=5",
+      "publisher": "Messenger-Inquirer",
+      "date": "2026-12-08",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
+    {
+      "id": "132b0ad16d7f",
+      "title": "Democrat Ocasio-Cortez announces 2028 US Senate bid to succeed Chuck Schumer, rules out presidential run",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTDhPMTU5Ym4tWHJBZmJ4M0E0STE5Y0NDcHpXYVh1ZkFzRU00NkZYYm5ZNXg3RC01MVFSc2xkajM4eUNKb0NoVWkzc19nUk9IVDRTNjl1VlM2ZmdFNUJDWjVDSDliRGNfUzg1VEtNYncyd3N3NV9HcjZEc05xdGVVcU93aTlRTmpoNl9aUlZEblRtZ1ByM2JfNnNvcjJxM0dTTmVHWlVwRFlwelBCTDBVNTNpb04wc1Y1WFBfSmxELXIyUU5mN29rWnpZOUNsc2VrNnU2SlJleHJITHlrVExpQUZ1RQ?oc=5",
+      "publisher": "Big News Network.com",
+      "date": "2026-12-08",
+      "topics": [
+        "candidacy"
+      ],
+      "people": [],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-09T06:49:06+00:00"
+    },
     {
       "id": "ec3a227e10e3",
       "title": "Castro emphasizes ‘only truth’ in impeachment trial",
@@ -3382,297 +3653,6 @@
       ],
       "feed": "inquirer",
       "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "976e01fef964",
-      "title": "Lacson wants AMLC to clarify report on Cale88 transactions",
-      "url": "https://newsinfo.inquirer.net/2350844/lacson-wants-amlc-to-clarify-report-on-cale88-transactions",
-      "publisher": "Inquirer",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "inquirer",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "0919e80dba7d",
-      "title": "VP trial: Raffy Tulfo raises possibility of Cale88 ghost exports",
-      "url": "https://newsinfo.inquirer.net/2350869/vp-trial-raffy-tulfo-raises-possibility-of-cale88-ghost-exports",
-      "publisher": "Inquirer",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "raffy-tulfo"
-      ],
-      "feed": "inquirer",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "323f587d4330",
-      "title": "Lebosada disputes AMLC report: I don’t know how they got the numbers",
-      "url": "https://newsinfo.inquirer.net/2350836/fwd-lebosada-disputes-amlc-report-i-dont-know-how-they-got-numbers",
-      "publisher": "Inquirer",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "inquirer",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "c85bf5ad8a07",
-      "title": "BOC testimony leaves Cale88’s inflow, sales gap unanswered – Barbers",
-      "url": "https://newsinfo.inquirer.net/2350860/boc-testimony-leaves-cale88s-inflow-sales-gap-unanswered-barbers",
-      "publisher": "Inquirer",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "inquirer",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "f75d6eb057e0",
-      "title": "Cale88 ex-owner cites error in employee count discrepancy",
-      "url": "https://newsinfo.inquirer.net/2350813/fwd-cale88-ex-owner-declared-workforce-of-2-an-error-real-employee-count-at-60-200",
-      "publisher": "Inquirer",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "inquirer",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "388cc07623e7",
-      "title": "Zubiri asks VP defense to explain gap in Cale88’s inflows, exports",
-      "url": "https://newsinfo.inquirer.net/2350853/zubiri-asks-vp-defense-to-explain-gap-in-cale88s-inflows-exports",
-      "publisher": "Inquirer",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "inquirer",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "3488381764da",
-      "title": "VP Duterte asks SC to void revised impeach voting rules as verdict nears",
-      "url": "https://newsinfo.inquirer.net/2350822/vp-duterte-asks-sc-to-void-revised-impeach-voting-rules-as-verdict-nears",
-      "publisher": "Inquirer",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "inquirer",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "ea98f8e22545",
-      "title": "VP Sara’s dentist says she started banana chips firm",
-      "url": "https://newsinfo.inquirer.net/2350816/vp-saras-dentist-says-she-started-banana-chips-firm",
-      "publisher": "Inquirer",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "inquirer",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "9f2b747ec7c3",
-      "title": "Defense presents documents on Cale88’s banana chips exports",
-      "url": "https://newsinfo.inquirer.net/2350780/defense-presents-documents-on-cale88s-banana-chips-exports",
-      "publisher": "Inquirer",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "inquirer",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "7b6ee0c9318e",
-      "title": "PNP to deploy more police for VP’s appearance at impeachment trial",
-      "url": "https://newsinfo.inquirer.net/2350769/pnp-to-deploy-more-police-for-vps-appearance-at-impeachment-trial",
-      "publisher": "Inquirer",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "inquirer",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "fd1aec3242c9",
-      "title": "From snack fan to investor: Witness explains Carpio’s role in Cale88",
-      "url": "https://newsinfo.inquirer.net/2350708/from-snack-fan-to-investor-witness-explains-carpios-role-in-cale88",
-      "publisher": "Inquirer",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "inquirer",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "c907aa93de70",
-      "title": "Sara Duterte impeachment trial Day 47: Cale88's financial controversies highlighted",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1011495/sara-duterte-impeachment-trial-day-47-cale88-s-financial-controversies-highlighted/story/",
-      "publisher": "GMA News",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "erwin-tulfo"
-      ],
-      "feed": "gma-nation",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "ac549b18b01a",
-      "title": "Senator-judges clash over inconsistent testimony in Sara impeachment trial",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1011477/senator-judges-clash-over-inconsistent-testimony-in-sara-impeachment-trial/story/",
-      "publisher": "GMA News",
-      "date": "2026-12-02",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "erwin-tulfo"
-      ],
-      "feed": "gma-nation",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "650a2c40c7a9",
-      "title": "Comelec expects 74M voters in 2028, up 6M from 2025",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PZWN2am9KN1BSbXZNcXZuZXhkTmhCUEl1REM5MEJ0NHlJSXpkOW55SXphYXdOWW1Jc1l6Nks1TTB1VENSNlBqUGVPMndXZ3NJYnduODJuUGxwOHBSLU13X1RPTHdrUWI0XzB2R19uMFRvb19yenZxaU5NRDU?oc=5",
-      "publisher": "Explained PH",
-      "date": "2026-12-01",
-      "topics": [
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-12-06T03:19:04+00:00"
-    },
-    {
-      "id": "6b0e5cda55b9",
-      "title": "Palace: Too early to discuss 2028 political plans By Ruth Abbey Gita-Carlos MANILA – Malacañang on Tuesday said it is too early to discuss political plans for the 2028 elections, stressing that the administration remains focused on addressing the needs of Filipinos. Palace Press Officer Claire Castro made the statement at a press briefing, when asked about her recent interaction with former senator Antonio Trillanes IV during a gathering organized by supporters of President Ferdinand R. Marcos Jr. Asked whether her appearance and singing duet with Trillanes could signal a possible political alliance for the 2028 elections, Castro clarified that it was simply part of the program. “’Yung pag-awit po ay naging parte lang po ng isang programa, pero wala pong napag-usapang pulitika doon. Mga biruan lamang po, pero wala pong seryosong anumang patungkol sa pulitika (The singing was just part of the program, and there were no political discussions. They were merely jokes, and nothing ser",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYm1OUElTSmcwZWxzU1BuQW4xRTFudndRVmFoQmRPcHlBQU9iRmQ3QUVFdWREaUg0S3ctQ0NrQ1diMm0tOHUzS3RyeldyeVFWTnMyNHM4MFBHY2IzYU9oNm9sVWVucTBnY2w0cGpHVklHY282ZFF0LTVFYW9KOEYyT0NGNWhjci1fUWFGcWR1c255enRmb2txZHRfU0dMS0dCSzhtQjRabWdUT3NwNDJuY0dwNzBuTlFmWl9DQ0pPaERUMXFjVnpsZWRsMVlncEJfRzRMSA?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-01",
-      "topics": [],
-      "people": [
-        "antonio-trillanes"
-      ],
-      "feed": "gn-2028-senate",
-      "found": "2026-12-03T21:36:19+00:00"
-    },
-    {
-      "id": "5dc8beb1431e",
-      "title": "GMA News. . Senate President Sherwin Gatchalian said the Senate is prepared for all possible scenarios when Vice President Sara Duterte takes the witness stand in her impeachment trial on Friday, Dec. 4, 2026. #VPonTrial | via Joseph Morong/GMA News Visit gmanetwork.com/news for more updates.",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdldsUC1oSU1za0JVQjZSekhRcGE2Nk1VVFR1YXZQN2MyZ3JfNmZzcFRzbG44d0lFMDhLOWJOWUhTeFZvZzFqUm4wLWY1Wkk5MEJ5cjg5WDJHWmxjOEdPb3N6aGdQWEFwUC00cjNBWXFZY3hqZWxOVDFVdUMwV2gzSWFDZjJlaU9CaGkxdkZtaXVpRGNHbmlLeXd2TjBONXg3bjV0SzVxUzJaWVd4WU91NXoyY0E5T0dfTXFGM3BIb3JEbXkyX3lBYlRiQXladVhHeVVHSw?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-01",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-02T17:33:56+00:00"
-    },
-    {
-      "id": "99957829e4b9",
-      "title": "Vice Ganda lands 24th in Tangere poll on possible 2028 Senate candidates",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmZScExUemRZMWlqaFRERmF4cUtoblF3VWZtdm5iQWxfN2tZckNiT0p4YlNhVnFXamE3VGhVcnMwMGdnU1REYjhPbnlHLU5OMi1rT0Jsd2FReTVNWjB5d1lIZUMxQTV2dlVJUE5SNU95c2hIOTB0N3FpVTg1YUFlZDlpUWZJdVM3Z3kxb0E1czZxc0FqSnphdnE2dWVDWkxySXZlcmdOTV9MWkdrYk9fTA?oc=5",
-      "publisher": "The Global Filipino Magazine",
-      "date": "2026-12-01",
-      "topics": [
-        "survey"
-      ],
-      "people": [],
-      "feed": "gn-surveys",
-      "found": "2026-12-01T10:57:50+00:00"
-    },
-    {
-      "id": "5e2c3906a77f",
-      "title": "LIVE UPDATES: VP Sara Duterte Impeachment Trial (December 1, 2026)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVGdTYVB2d0FfS1RmSHFXVkpIZDZNYmkxU1FZaHh6cnd6cGNsUnJhaVk0bjA5eDZBUEp2Wk5vYjVXVDBxVDNxNWpvbzVQN01VbnltNnY2cGp0c2xwMTZWZ0NKMl9Sc0lGS0RDTXJfZE5fT0M5a3U1czRxZWt4OTBteEEyc19kWGdwZlVDYVJCUnhNNmt0SXJXLXczZ0hMZmhkUmdaTkZCV3lESVdUWUc1OVQ1cHlwczR1SEZV?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-01",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-01T10:57:50+00:00"
-    },
-    {
-      "id": "a1d863dcc7d4",
-      "title": "GMA News. . Senate President Sherwin Gatchalian said the Senate is prepared for all possible scenarios when Vice President Sara Duterte takes the witness stand in her impeachment trial on Friday, Dec. 4, 2026. #VPonTrial | via Joseph Morong/GMA News",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdldsUC1oSU1za0JVQjZSekhRcGE2Nk1VVFR1YXZQN2MyZ3JfNmZzcFRzbG44d0lFMDhLOWJOWUhTeFZvZzFqUm4wLWY1Wkk5MEJ5cjg5WDJHWmxjOEdPb3N6aGdQWEFwUC00cjNBWXFZY3hqZWxOVDFVdUMwV2gzSWFDZjJlaU9CaGkxdkZtaXVpRGNHbmlLeXd2TjBONXg3bjV0SzVxUzJaWVd4WU91NXoyY0E5T0dfTXFGM3BIb3JEbXkyX3lBYlRiQXladVhHeVVHSw?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-01",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-01T10:57:50+00:00"
-    },
-    {
-      "id": "376685facbdc",
-      "title": "VP Duterte’s testimony may be stricken off if cross exam skipped–Tongol",
-      "url": "https://newsinfo.inquirer.net/2350291/vp-dutertes-testimony-may-be-stricken-off-if-cross-exam-skipped-tongol",
-      "publisher": "Inquirer",
-      "date": "2026-12-01",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "inquirer",
-      "found": "2026-12-01T10:57:50+00:00"
     }
   ]
 }
