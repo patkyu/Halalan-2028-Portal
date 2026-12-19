@@ -1,21 +1,21 @@
 {
-  "checked": "2026-12-18T01:32:23+00:00",
+  "checked": "2026-12-19T01:24:25+00:00",
   "feeds": {
     "gn-comelec-registration": {
       "ok": true,
-      "entries": 9
+      "entries": 14
     },
     "gn-registered-voters": {
       "ok": true,
-      "entries": 8
+      "entries": 9
     },
     "gn-2028-president": {
       "ok": true,
-      "entries": 35
+      "entries": 28
     },
     "gn-2028-vp": {
       "ok": true,
-      "entries": 33
+      "entries": 35
     },
     "gn-2028-senate": {
       "ok": true,
@@ -23,7 +23,7 @@
     },
     "gn-surveys": {
       "ok": true,
-      "entries": 11
+      "entries": 10
     },
     "gn-impeachment": {
       "ok": true,
@@ -51,6 +51,463 @@
     }
   },
   "items": [
+    {
+      "id": "8fd32c5fff58",
+      "title": "The Commission on Elections (Comelec) has set September 20 to 26, 2027 as the period for the filing of certificates of candidacy (COCs) and certificates of nomination and acceptance of nomination for candidates in the May 8, 2028 general elections. http://tiny.cc/gdbf101",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZ0xoaDl2azJHaG9ueFNwMGk0VDZaN1dVWmhyZTgyakRMN2NidE1qdkNlelhQeVJLOUZtOEZrX1NLTEFDUkdnSXNSZmQyc3V6dGFReFI3b0pBOHRxbjUyeTZvNC10WmNHdmk1NFJvWEJubGJaNG5iVENPbU0zUWRmdXVJRTFZV3BzS1lGNzFuSG9iYXNVTExyenI0bmpiaDlrbDVyNzlyX2NIejl2U3Y1TGFkSWFiMlJBX0plcG9ZcW9xS3BGczBtVXRhUXFiOVdxbHpxR1R3clBEclU5Tmc?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-19",
+      "topics": [
+        "comelec"
+      ],
+      "people": [],
+      "feed": "gn-comelec-registration",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "69a9f403b18f",
+      "title": "Comelec schedules filing of candidacies for 2028 polls on Sept. 20–26, 2027",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObk1YSzBQRFE4Y1NtVWtZTHFKS0lnemlXWVMybVNZWGV6OWp3WHhDWGFGd2RGVXFSMEE2T3FVb19NU21CZlBIRi1HUGhaeE1tVEw5RFpWOFVYWFZTMFg2U3ZiTTJiZU5rUEVfTWl6ZFNDdjlPQ1Q5Z3VZUWZrQ1pWV3ZEQkR5MHI1T2Z3MUJHR0VaT3hyOW84T3VybUctMkNnRUhrdw?oc=5",
+      "publisher": "thechronicle.com.ph",
+      "date": "2026-12-19",
+      "topics": [
+        "comelec"
+      ],
+      "people": [],
+      "feed": "gn-registered-voters",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "37c94fa3e40a",
+      "title": "MAP to government: Restore public trust, pursue reforms",
+      "url": "https://www.philstar.com/headlines/2026/12/19/2577790/map-government-restore-public-trust-pursue-reforms",
+      "publisher": "Philstar",
+      "date": "2026-12-19",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "philstar-headlines",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "c55d42b164d7",
+      "title": "Comelec sets September 20-26 for COC filing, nominations",
+      "url": "https://www.philstar.com/headlines/2026/12/19/2577792/comelec-sets-september-20-26-coc-filing-nominations",
+      "publisher": "Philstar",
+      "date": "2026-12-19",
+      "topics": [
+        "comelec"
+      ],
+      "people": [],
+      "feed": "philstar-headlines",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "07ed9b871325",
+      "title": "Senate impeachment court formally notifies Duterte, Malacañang, House",
+      "url": "https://www.philstar.com/headlines/2026/12/19/2577800/senate-impeachment-court-formally-notifies-duterte-malacaang-house",
+      "publisher": "Philstar",
+      "date": "2026-12-19",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "philstar-headlines",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "7874769eba03",
+      "title": "‘Criminal cases vs VP Sara move forward’",
+      "url": "https://www.philstar.com/headlines/2026/12/19/2577803/criminal-cases-vs-vp-sara-move-forward",
+      "publisher": "Philstar",
+      "date": "2026-12-19",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "philstar-headlines",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "2126f19fe2ae",
+      "title": "Palace: No VP shortlist yet",
+      "url": "https://www.philstar.com/headlines/2026/12/19/2577806/palace-no-vp-shortlist-yet",
+      "publisher": "Philstar",
+      "date": "2026-12-19",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "philstar-headlines",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "78f7b41de31b",
+      "title": "Post-impeachment: No backlash, just a reshaped political landscape",
+      "url": "https://www.rappler.com/voices/thought-leaders/sara-duterte-impeachment-no-backlash-just-reshaped-political-landscape/",
+      "publisher": "Rappler",
+      "date": "2026-12-19",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [],
+      "feed": "rappler",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "9d3cf7c236a0",
+      "title": "Comelec sets Sept. 20-26, 2027 filing period for 2028 election bets",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUTBuZkRqdmNDM00wM2pISVlFbndEOEFKeTBLTHpGM0VKSjFIVW0wNENGeWcyUDdEOW1hT1VSNldNREpGZVBJSFNMd0FiUzBmUS1STG5yalRmcTJHZXA1Y3F5V29wSXQ4UENMR2UyREM2bFJMMG1LVkJxR05MUWUyTkJrUU41QmVTenVLazNKcGNOaEdZSm5WM2JDMWM4OUpCeGNMdlNrQWVYSXVtLW84dF95YlljZ1JWT292bW9JZzBJdFlNNFBUMHJB0gHPAUFVX3lxTE80dTNiV3JocVlsQXlaMmhqRHZmOEpiQUpSanYxLU05Y0VMMFFqODlyQUJMN0VWUTJBa1RYdDEtOFo3V194d05yTmFtYnV2eXBobHFrZ1RJbk9mclJORDk5SnZGMlVhU25EdElwenIxU1VwZTMtNmhTbDFHeWdZTVR6UF9hMEVYc29nVkdrOUpxQmxNNXpmb1ZfanhUZmdpc0VodC1ETzN2STh2MFJiSXExQk9kblBUZ0ZfSTdPNXppenBEWnZ1MlU1eHd3YkFXOA?oc=5",
+      "publisher": "GMA Network",
+      "date": "2026-12-18",
+      "topics": [
+        "comelec"
+      ],
+      "people": [],
+      "feed": "gn-comelec-registration",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "47321ef67e68",
+      "title": "Comelec sets Sept. 20-26 filing period for 2028 election candidates",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcnVzaDRqZS02SEhud3kzREVCa3d3Qm5KaFJKR29IbF85dEJORjFfMDM0UTVaa21odVktdUpRSVZyRlQ2S21tRlg5STVBYXVaYUcwcU01RjdfM0s1TVRZLUJsWjdWUEZQODNLNXBNaFJqV1dvR0Y0eHdDYUROdnV4eWZlT2pIb2FnVjlaVXNEYy0yRlpOVUpyU2VsY2RPZVRD?oc=5",
+      "publisher": "Inquirer.net",
+      "date": "2026-12-18",
+      "topics": [
+        "comelec"
+      ],
+      "people": [],
+      "feed": "gn-comelec-registration",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "ebb500c9ba7c",
+      "title": "READ: The Commission on Elections (Comelec) has set September 20 to 26, 2027, as the filing period for Certificates of Candidacy (COCs) and party-list nomination documents for the May 8, 2028 National and Local Elections, under Resolution No. 11302 promulgated on Wednesday, Dec. 16. (📷: Comelec) | via Sheila Natividad",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQXdEb0kxNWxFWGF3Q2NVZXNpMFlsck1QQVM2THpDeXFjdVFLODlHVkN5cHN4bk8xNndYbXdxTVF1clpSQ2ZRSDc5THN5UFRHMDFUQjhIX1pBeGEtUFMzeEEydVNZSUlUTTFWMXdJRUFTRnFxVkhNeVotM01fdDh3dENyYjRJMl9wTXhHalBQU2hvcHZzc0FnNjBPMkhoZ3pDSkdjaEpibEcxNm1HRG1QbU1EVkxVTmdXRXB3UzYxZFRiQzIwWTZhZ1M3T1kybHlWaVE?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "comelec"
+      ],
+      "people": [],
+      "feed": "gn-comelec-registration",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "d39b82b3ce21",
+      "title": "Comelec sets September 2027 candidacy filing for 2028 polls READ: The Commission on Elections (Comelec) has set Sept. 20 to 26, 2027, as the official filing period for certificates of candidacy (COCs) for the May 8, 2028, national and local elections. Under Resolution No. 11302, promulgated on Wednesday, Dec. 16, 2026, the seven-day filing period will also cover certificates of nomination (CONs) and certificates of acceptance of nomination (CANs) involving registered political parties, political coalitions and accredited party-list organizations. Comelec said security, structural and logistical limitations at its headquarters in Intramuros, Manila, necessitate the selection of a more suitable filing venue. The early determination of the filing schedule will allow the poll body to finalize procurement requirements for the venue. The 2028 elections will see Filipinos elect a new president, vice president, senators, representatives and local government officials. The resolution will",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPS1dub0FyUTh4b2VQUnlNaU1aWjM2THFTLW9kd0gwc0dxYjRERVdUeVMwYl9hSUdrSjdONzdPQ2lSNExySnhMbmFYc1Rmbm9FSElxR3NYc1Jka1FTOFRkWnMtd2tlM085M014VWlDbmt1S2RmbEJyQm1rYXdZLTZTaXZfWG1LMUNUMUJUVDB0dUZEZmtjQnlDRnZlOUxHMTRrZVRvUVVVQ3g2R2hYVkt3MUpfWFRjQUNfVnJSR0dlVExYbFI3ZHktYVZob3dGSjRvQXFaNGRqRjc4c0l4?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "comelec"
+      ],
+      "people": [],
+      "feed": "gn-comelec-registration",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "9831e680f419",
+      "title": "Sara Duterte’s ouster removes frontrunner from Philippine 2028 presidential race, but family remains a force",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcG9CV3dZN1ZwRnEtblIzMEcwY1F4UDBnYzBPSlkyd3lGSEo4d1hicC1EM3VydEhvR0xJRUpYVHpWWU5JZEJHWVlLWklENVQtdTZqZV8xV1FPSEdfMEFQN0VnY2xaaUpUVElKNFdid0dEUE1GWjFmdC1tU3AxSmpSdDlKNEhHcGQ5RlFBaVJpMjVwV3lvbjMzbmphcGx6Yy1pSk1uNVlKSWw5TGNpNWpTRmFIa0JtYzFIa0dHeW1HTTEzLVo2OWo0Z0NlNzFld1UxQjA3cjlOQjhiQQ?oc=5",
+      "publisher": "The Straits Times",
+      "date": "2026-12-18",
+      "topics": [],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-2028-president",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "108b7ec0c209",
+      "title": "Sara Duterte’s Impeachment and the Battle for 2028",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTmgzbUlaZk5tQW1KQnZwbWI5LWRuYk00T1VldWx1V1FlYnZlQldMb3JUX19oSW95aXBnb3BrZllBRURWSHE5eDBTQ0hfOHA4dG1Uc0ZaMmxDWmJ3NGdhaFR3azJHbkY5WkVyX2Foc2E0a1hFRWtYbklnbGlYRG5HLXNQU1JXcU1Mcm1YTQ?oc=5",
+      "publisher": "Asia Media Centre",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-2028-vp",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "655f0e110f06",
+      "title": "Why was Philippines VP Sara Duterte barred from public office? What it means for 2028 presidential race",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPSzc0Vk5lcldiZ3otQi1PQ0pRMGcwd0N2M1VpT2xGaG1GLS1tQkNQU1B4US1kTEVVZW1LWVplUUtFVmpmUy1tbU12SThGcTItQ1ozYzFZZ0E5N0IwN3V1cjYyQS1mWFVwS2dvdV9laEJmeFRFRXA3OFp0am13dGtfMDdQUDJEb0pNY3V5VXRkcU9CT09JbzBSU0NBZVV5Wm5mUTJCckg4czNrX18wSzJKdkxiQUtzMW9fUk8tZ0NyamZWcTVvYmo0Qkoycnl6QU1BeFUyYWQxYkF4d2JXdzl0aFFjMHkwSmxFUDl2S3VQRDJiZWkzcmk2NzBoQWpWMk9VZTFHUjVxWmJtOFg0QTV6bXlGd0J2NzBEQjdKY2syNnkwcXlKTVJr?oc=5",
+      "publisher": "Dailyhunt",
+      "date": "2026-12-18",
+      "topics": [],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-2028-vp",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "76fe7d77d5e5",
+      "title": "Sara Duterte Impeached and Barred From 2028 Presidential Race After Historic Senate Conviction",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONTNEMDRncDVuVDktbTJwSksyekpzVlJ2Znh2MVFNaHJzZ18wZGxNbTN0aHViTHBuQVBOM2Q1Z05taGRCdVNvbFZ5SHZtSFd1Q1hudFV5UV9HNnY5ei1CN3VnTkJkcW5KNlJfa1dPdlVhQ2Q4elVtN0ZWcnVzQUdpaWhsWTRWbDRXVlk3U05iTkwtTl90WEF2MDMtS24xY3dQRXBOSEFJVy0wUC1vR0pIOWpveXJGZ3dKZ2FCdUFn?oc=5",
+      "publisher": "Olorisupergal",
+      "date": "2026-12-18",
+      "topics": [],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "1384d797f324",
+      "title": "ABS-CBN News. . ‘I THINK HE HAS GREATLY WEAKENED THEM’ Former presidential adviser Ronald Llamas said President Ferdinand Marcos Jr. has significantly weakened the Dutertes’ political influence, as seen in the declining turnout at rallies supporting Vice President Sara Duterte and the potential impact of evidence presented during her impeachment trial. #ANCSoundbytes #VPonTrial I via ANC 24/7",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVUFaQ1lYZlU1bHVtb3FMSDJIMzhiWjRLbmZNSDdib2dlS1NFSTlKdjFKdFdLUFJvaHF0TEo5Z2xIMFJHOG9FZUVXbmpPRFdGc2gzUVdlR3Q1ZExuamFmNVBGczQ5MUVWbnlnUVZhYjhCN0hsWnBFNEROWXNGUlJXdjV4VGhYd0paZGdrcDRXZ3U4WEc5Y1ZJSHB0UjdVcVN5eTh0QzlzU1JzM0QwR2l6RHl4LTU0UjJ5ZmRWQTBxUDBlRlp1dExlVTQyenNVRXlkcUdNWEN2SDk?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-surveys",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "73fb4731eb9f",
+      "title": "FULL: Senator-judge Mark Villar voted to convict Vice President Sara Duterte at the conclusion of her impeachment trial on Thursday (December 17) on allegations of unexplained wealth under the second article of impeachment.",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZHBJS2VhU0FSRjVOTzFod2ttR3l1Q0ZtbXl3bWJwNDFKY2ZaMmRiN3hrOF8xRVp4QlQxNjJCYlNQeXZMSjlKTDBUdEMycXUxSm5jZ0F0akIzY3dtaVhLeGltbjVSNmZ4UFdTM3k1SEdSNldJdTN0VXp3b1dzV1hmVE40elJ1YW5iMnU2dDJhYkpFdFFiRWVvbUhoU3Uya2c2VzhrYU8xRkVCVDQ0cDU3R2hQYmNORzdtOXJFOTduZ0RLVE9KRE9uUjFhaW45VjVDSVd1VXNiWQ?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte",
+        "mark-villar"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "802178a3d73b",
+      "title": "PTV. . #PTVNewsTonight | Senate Impeachment Court formally serves the Notice of Judgment on now-ousted Vice President Sara Duterte",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNHpGQzdTZ01PNllzQTRqY1pPdi02V0F4NnZMOTBaSGJjR3AwaDlHTXZuUkNHUTA4bkM2bjlHWGhOVlVYdnJPTmJjWGZOYl9wdHBuN3o1dUQzcmpFMHcwaEx4YndMOUU5T3kyZU9Vcl9ucEsxdk1yV3B4aDA2Z1FaaHZSZ1JuX0Z5MUQ0ZUxaZVRiX1VhWFhmNTI0aFhkQWUyaE1WNmIwamJtc0d5WHlZa3pkRjM2UmxBcV9QVGJtQm4wQmZLLTVHOThpamtxNUVlQlE?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "186047d96b78",
+      "title": "Senate impeachment court serves notice of judgment on Sara Duterte's trial",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdnQxbmNHTk9nN1I1YVZweDgzdjRwcE52c1RZNjlRWEoxT1B2QWpVRTJWekxXaXkzR2dGWVM2amVuREgwUWVwVUpXOGY3NVo3ZjlkSlotWWpjdk45QnlQRnU3bExCOFY3MTFxc3hLM0M2OU5ReDRaOFdQN1RCeEdQTng5LTM4bU9hSUFLSEg0a2FlYWV5Wmp0SFFGQm56STIxNVF1UWc4OTJuZnc2MHQzQVJndkZvTFcyRGVZSUxySTBob1RQenc?oc=5",
+      "publisher": "ABS-CBN",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "826cebbcdb91",
+      "title": "Rappler. . For the faithful, ‘love of God won’ in Sara Duterte’s impeachment verdict Lawmakers, civil society groups, members of the clergy, and ordinary Filipinos celebrate the conviction of Sara Duterte in her impeachment trial. Full story: https://www.rappler.com/philippines/clergy-laypeople-religious-groups-reaction-sara-duterte-impeachment-verdict/",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUC12NzVhOFljay1FTF9kQlk3a09uSjFaOTcwZ1ZtMUxNNEdaVzBwNHpmdEJsdXdBZW1ibkxkVGJialpnVGp5YlNhT1diX2RJS2IwV1FfTGtaN2x5ZlRRY2hXV19SWVFwSEYteXdfOXlRY0lBdTB5M2VncDFTandER1pJNkd6RFYzQTF4dUxPakh1SXZ6UEFYLTFncnRiQzE1bEhJeXNJalRtOHBpTFVxSEtfZjlpVFNEcVRXRXhNOXNqLUEtSUNxOHNhY2hsdm1wSDlBajA4T3E1bUE?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "6aba3470156a",
+      "title": "The situation around the Senate premises in Pasay City has returned to normal following the verdict on the impeachment case against former Vice President Sara Duterte, the National Capital Region Police Office (NCRPO) said on Friday, Dec. 18. READ: https://www.gmanetwork.com/news/topstories/nation/1013034/ncrpo-senate-security-back-to-normal-after-sara-duterte-impeachment-verdict/story/",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcUpNZ1NYaWJNYkJ6ekNKZVBOT290eERwU3QtcGljUlljbVJ2ZW5UalpNcGJ5eF90REtHdzVkcEN4T1dnVDQwUDZaZndrdW9ISUV5dy02Q3huOEkydGk3TVQwMTFjTEhjX0dEcjlwNmM4VjlDRnZkYkpLYWFxcnpoZmJvMFNrWV9uYkp1X3QtLUhSQndjQzllZnZqczAyQktMYWdabmMwc3NTd3VvcXNjTDItVzlXQlF6M0xpVGUtcUdZYUN2WjcyZkFtUjFiV0FGNWNz?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "0202b486aed7",
+      "title": "LEGAL REMEDY AFTER THE VERDICT Former VP Sara Duterte said that they will not push the petition for certiorari especially since her lawyers are taking a rest after the verdict in her impeachment trial where she was found guilty by the Senate impeachment court. WATCH: youtube.com/watch?v=p1hp0YnzVnk Visit gmanetwork.com/news for more updates.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSktvd3Z5Uy1vX3l4RXdXZUpDMnlqZV90R243S0V3Qk5EWjZPcHhtQVA0VVN3VGxBNXpvekNibmZ6Z3BkejBPbG1RS0NpSS1UOEIzMXV5QnllRTFZLUQzaFVQamg4dFBWcXd2NHFQMkh1MEJXeXhfZEJjdV85Q1JjUEpfYVdiTGVxRl85RDhCUE93U0R1RFlmREkwUlpndnZrTHQ2b3hEUGNhZUpzc1JLU2FwaWo5NXhjOFFIN2VPYUs4MHNHb0d5b21oYkN0ekZaeTg2VA?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "9ac23527b4b1",
+      "title": "PTV. . #PTVNewsTonight | PBBM says administration respects the decision of Impeachment Court to convict Sara Duterte, ousting her as vice president and barring her from holding public office",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNR2ZkdVBxOURndlFXM1RjMzBJQlZZZHoyMHhLcmhXSDJlUm9SMlJZUEFYaTEwRG4xVEdOZmVRejgyNGdpUmFsWUU1WlBRaU84ZHR5NUZEVmVRNl9IQjlxM3JSb1R1QXpPY1BHZTJsMVZfZEgzS1RrZmFoaFFJV0Z1bE4yR0ZIOVlicGVGS3ExNHFTZ3RmcEw5Ukk1MmJaUmVDU2xxbDJzaEFKekNRUWs4dXItYXM5cDhCQ1pZdjdaNDJEaU00ZFdxOWdIT04wTngtdWc?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "719fc2d6e5ea",
+      "title": "Philippine Senate convicts Vice President Sara Duterte in impeachment trial and bars her from office",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdW15eWF4ZkRfZXRCTXZ0M0JHaXM3bTIyTmlQS0JBRktHUUZkVVNvUGhIMTBVN3NRcXZ4djVHWVl3UVpnMEhGZms2U2ZLUmJyeU1fNGwteXU3Zlg4amZ6ZHo2MWxRZmxqNmd5Qm5fbUpHLUZqOHFrZy1OdWU4bG9SVkFScnZGQ192Ylp3U9IBjAFBVV95cUxPMmdvdWJYaExISkxxSFBLY3VXbkJ4Y21lQ2ZYRF9DbU45bWhwem90djBPN3ZPbk1kcU9hczY1UlFiQVNJSG5BX0M2U1hMRnBSYUxyZWRReXFZVURBUDhGZnJnMV90Yjh5TVQyc0Jzc3NadG42RDdVU3Q2TFVRUVo5WFU1YzhFeXBsa3ppeg?oc=5",
+      "publisher": "DW.com",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "28ed39052133",
+      "title": "A viral photo of ousted vice president Sara Duterte crying was taken in February, not on the day the Senate impeachment court handed down its verdict.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQUNzVWxtZGdCcHMwUlA2dDByYmFVTDU5VW5uaHZVcklqel95dnduSjNhQ1NJMlRkaGJMUEhmblVaUzV6NVBKT3JMa0lJeDBEdmladmd0dWgzaVRiSHlGYnN3VHpsZlpTMkxlY0lnUlBLbmoyZllHdW5aU2U0ZzlGM194bjJieVROb3hIZ195SmNCSUMwZVl0ZURQZWdxRnFvMlVoRWRIVUhFd3BGZjMxWV8tTFlDWWd1eWUtSEQxTkFqcWhBOWZjNUhaQ0pOZVVmMHdCY1cwWmRnazZG?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "6aad15593f28",
+      "title": "Rappler. . Sara Duterte accepts conviction verdict | The wRap Here are today's headlines – the latest news in the Philippines and around the world: * Sara Duterte accepts ouster, does not encourage protests * For the faithful, ‘love of God won’ in Sara Duterte’s impeachment verdict * Business group: Sara Duterte’s conviction ‘significant step forward for country’ * TikTok fined record $2 billion by EU over harmful addictive designs * Carlos Yulo and Chloe San Jose wed 6 months ago https://www.rappler.com/video/daily-wrap/december-18-2026/",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV0V6WXdlT040c01ZUF8wN2dwbTJDUnBTY0o3Y3FUOTNVRTJCX19xclFnWmhBSjQ4LU8yWlN2NTE0SWNVNmxvVG92NFd1ZHdHaWhLX2xiRm01Rjl6WTVNWl9uZHJPWlJDWkxHblR4WUJQQzN4V1lld3p3Yk5mZm9PZ2VkVjkyN2ZmeW43UVl3X2xkSjhmdXVhRlA3RTdjalJqUUlFU285RmF5SjBmQ0ZaX2l6MXE0WHBvR3dIa2wxcHFuVHgwaXo2TkliNlRzTU5TYU5WazN0dnpQWXhh?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "d2111e83b420",
+      "title": "Makabayan Bloc eyes impeachment complaint vs. Marcos in 2027",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1013085/makabayan-bloc-eyes-impeachment-complaint/story/",
+      "publisher": "GMA News",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [],
+      "feed": "gma-nation",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "fd45ebdea1de",
+      "title": "'Small chance' for SC to reverse conviction threshold ruling --Tongol",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1013091/small-chance-for-sc-to-reverse-conviction-threshold-ruling-tongol/story/",
+      "publisher": "GMA News",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gma-nation",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "4653d353c123",
+      "title": "MAP: Sara Duterte verdict a milestone for good governance",
+      "url": "https://www.gmanetwork.com/news/topstories/nation/1013073/map-sara-duterte-verdict-a-milestone-for-good-governance/story/",
+      "publisher": "GMA News",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gma-nation",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "c2c7c8488015",
+      "title": "HIGHLIGHTS: Impeachment trial of Vice President Sara Duterte",
+      "url": "https://www.rappler.com/philippines/vice-president-sara-duterte-impeachment-trial-updates-videos/",
+      "publisher": "Rappler",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "rappler",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "4dfae96f147d",
+      "title": "FACT CHECK: 15-vote conviction in Sara Duterte’s impeachment trial is legal",
+      "url": "https://www.rappler.com/newsbreak/fact-check/conviction-votes-sara-duterte-impeachment-legal/",
+      "publisher": "Rappler",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "rappler",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
     {
       "id": "f7253e42e1d7",
       "title": "Philippine Senate’s 15–4 vote ends Sara Duterte’s 2028 presidential bid",
@@ -214,6 +671,274 @@
       ],
       "feed": "philstar-headlines",
       "found": "2026-12-18T01:32:23+00:00"
+    },
+    {
+      "id": "8d9a11e8e7da",
+      "title": "Philippine Vice President Duterte Ousted Through Impeachment, 2028 Presidential Bid in Jeopardy",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55NVlVNG94RGNDcm9DLUFVUnlwRHlEbTRkZm5hemlJVk92QzRkWUVod3VCamxLazd2eHRieldJbVhpbkwxMENKS29TeWlpUFQ2UFE?oc=5",
+      "publisher": "뉴스1",
+      "date": "2026-12-17",
+      "topics": [
+        "candidacy",
+        "impeachment"
+      ],
+      "people": [],
+      "feed": "gn-2028-president",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "090da2170846",
+      "title": "Sara Duterte ousted: who runs for Philippine president in 2028?",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTml0UE96Ukw4THNnT0prWE1IdlZxdUgxTEZBV29LaHd2NmNUaTFZdjBWYVZKOGlOeGZEMzhzd2Z3NG43QmRjQkNTdWFxeF9VdExiVDRmaVNFU1gwaTBlME4tMENZaWdQNkNwbDN2U1FDSHhXcDdra3VxcVJZd0lzT2tzdTdCc2FvMHJKVDE0WG4xUmp5S001dnVLSTJWcWVTUV9LU0RYX185LWI3amVkTHpaeWZhdDdYU0lyMXFidVVuZEhl?oc=5",
+      "publisher": "Nacionale",
+      "date": "2026-12-17",
+      "topics": [],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "e58031fff69f",
+      "title": "Philippine Senate convenes for ruling in Sara Duterte impeachment trial",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUGZSUlQwUFI3RU45MjQ2cnJybGxtZWpTaWhlYjJESkNNRmttNXJKX3JkOUVTaDVqeGJhSEw0bFVwNzdWWHhuV3Z5WE5NdENlRjg5SkFIQzBjQThZeGJOM2xxNzZaaHhFQjlJOWNLcDdDMzNxc05DeEEzR2gyeTJxOUhnbHFzZUs1WW5TdU8zbWh3b2NKem94LV9zMlJJNkJYcV9janFfZGI3dW9S?oc=5",
+      "publisher": "The Japan Times",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "ca70f0bb4c5a",
+      "title": "Sara Duterte convicted: Impeachment court votes to oust Philippines vice-president",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
+      "publisher": "BBC",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "9a3f343ee99e",
+      "title": "LOOK: How senator-judges voted on Sara Duterte’s impeachment case",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYkRUdk9LN2pBUlM3U1JnWDg2TWp2eUNROW1DT3dtNkZya1BxN3ROdWg4LVQ5ZXFBNi1ZVGlsOXdCOVo5WEU2Y2p0anVuWEt4Y19mMW1VcnpMYTh1eV9OQ3hOU1FLMFZKM0hsQnMtV0VUbUZwV256R1BVWEtHYTR3eWJPZTh1V1RTcjFKUlZiT096QkF0UHhjSzEyRTNMZTFNT1hF0gGoAUFVX3lxTFBYRFRRWEVnLWRBWDRwbDNVZ2NZVzNkVWFSSnBCc053a0s5YTI4WE5XeEo4RVM4S2QwTVd3T19FNnBsa2VtXzRJUE5kekJONzNLUFBkSml4Q2xDV19wTlFRMUNkR2gzd1dZUkI4cXZ5Z2ZvV3J5dHZFV0tpeFFFS04xY1UwRGJ1MGlOX1g4OEpWYURCS3J3bGtLdktkaTlEU3F2azladnBZVA?oc=5",
+      "publisher": "Inquirer.net",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "a805a3b644e5",
+      "title": "MARK VILLAR VOTES GUILTY Senator-judge Mark Villar voted to convict VP Sara Duterte. #VPSaraAngHatol Tune in to the live coverage of GMA News on the impeachment trial of Vice President Sara Duterte: https://bit.ly/VPSaraDuterteImpeachmentTrialDay51 Read more for updates: https://bit.ly/VPSaraDuterteImpeachmentUpdatesDec17",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdzdXMXhwUTF1YUJueTZaLUhrTDhmdENYVWJmTFdfVGl1WHpFckI3OWVIcnFuZnBJeTNaSDdIZjFRcGdlV3lZeFBfRlRHMnN0cDFoVnI2UGxLdlRpVjlEOXhGWFdodl9QTzZsUGxwbjdyQjlZeVN4b3RmVXk3Wl91SkVMM2N2SmxLOGhVTjNiN1RsTzNzU3NpLVFkRFAyMmh1Sjd1RTBoZTQzUkVfOEdrTnBpQnN0SzZpdWRQMlhFNTBNZWpyWlUxUWVUNVFQMEFwU3pZ?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte",
+        "mark-villar"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "f235d6c472dd",
+      "title": "Sara Duterte convicted, removed from office in historic impeachment vote",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXRVVG1HRW9OZDVaSkNzeGpleHExbGo3QjZGQkR5QUdFWXBLaDM4ZlJURlpJTnJnU3Bid2xOZkxPcnZfekY1OVEycExrVURKQVBHREZHZTNsdjZXT3JXRExKYS1GQldXT3Z4Q0c5TngxR1Z5MW45eTh3T18tNzd5U3c1VVoyQkdXV0lWQnV1ZTc1VUkwTWduQldhWklhc2JRZU94YlBMNzFoQ0pqUk1XR1o3b1lRemxK?oc=5",
+      "publisher": "Philstar.com",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "3426d104dde6",
+      "title": "Cayetano votes for ‘mistrial’ in VP Sara Duterte’s impeachment trial",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOLUZKeHpmd2JNdXFEdXlkRTNXQkNTV2FhT2dKOXgwcXFWejZ0cDJhMjZldXQxU054dUxUdXMzYWZOcld1MUN3RnNycjlXeHVwYmNSc1hPaUw3MGR6YldiRXp4cVU5akpmR2ZRVWFRbG1tUUlPWkJBOFI5SkdjWlFPRi1XR3hTNDc3Z3YtS3VHUHJLTXB6OWlZR3JUUUF3cmU4cXI0M0dn0gGrAUFVX3lxTE1Gak5VQW9INy1jUE42SUJmUUk2NFlOOTJ2OE1QY0x6X2NxczZoaWFoTl9saVd4X1Q1N3diVWxqaXZpRHhSRHROMXZCbk5tOXJZZDhkTkZsTDNMTUZCZ3QxcllJLVhOUm1nbEg5dWVKVmFETWxNdnVMTHd1VUlKQ1VreDd2N2p1bHIzQnhWOFFaSXhGM1VQS0tBenpmMzExRHBEbmZyWWJ0NWQzaw?oc=5",
+      "publisher": "Inquirer.net",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "6c082b6cb0b2",
+      "title": "Supporters of Vice President Sara Duterte chant “Acquit VP Sara!” in front of GSIS Building along Diokno Blvd as the impeachment verdict is awaited today. | via Jeff Caparas, ABS-CBN News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDJjSzFTMmhDMHZYNkVLSEc1eWdTQnpZdkZmelQtbmJNOWxxLTE4Nmxwd2txdllwNzNIY0JaZzU4RDE3UU9xbC1KNFA2eXN6Vml1dDBVWktkZjNvdTRtbU5LVzNEc0VBVE8ySDZRYjZjNnRTVzFEVnlaY2lhdVk2eEl5Sm01bXFCLU9LZ1d6X0ltd0w3VEJYV1ZtVjJiR0t3bjdUZmtUWUZmQ084X0Z0X1hCSjE1azlnaUlGazR1dWY5M1F2SEtHWlJNSVR4NTRmNTdPeDB5RQ?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "792305b2bce8",
+      "title": "Truth prevailed in Sara Duterte impeachment case verdict – Adiong",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONjduN3plZnZVa0lOaU9oRVBFVnlEWG1XaFpmSDRmcUxYeklPQTY2bjFqWjJSTkhKa0dsWTFUN1BfNG5rMFR6dk45Tm92V2QzdEJMOUFuVjNLY3VXMGpMNUVqVFc3TU1yRFloSFpMZWFleWxwbV9FSzBzVEx4dWZXbE5fLTQyN2tvdTZvZFhkZURRYkMtcHltR0NvUTExRHhXTVFF0gGoAUFVX3lxTE01UEgtcm16clZQOEd3T1FOZGhpM2hYT1J2QVNmUzVpTUQtM0ltV3F2UF9YZUtQRHFIazdfb2IwQWtZRVhmNzdnNXl6ZzlLb0RVN0h2S0NYc2pWZERLT1V0bjBJY0pIMUFKeWJ6MV9GY0NMdWVYbUQtYTlUZklpQjJFaEoyNGVNeEtOQjBOSjFPRGR0TktJNU9KaXQzSTRaN3F4TjJBNG9WNw?oc=5",
+      "publisher": "Inquirer.net",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "eaf0e9f935a8",
+      "title": "LOOK: How senator-judges voted on VP Duterte’s impeachment verdict",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXppMVhlTmFoSVU5b1pKQmVZOE8yYjROSjVHY1FoYnkzNkZPU0N4S3pKUTZpN3dKaG1vdXBfTTg4SGhzZVowZk1iRHRlTjRwMTZkM3hocTlCVkFNY2RrTnVMbUl3YTFmd1hLV2RnMWRQNU1rV1FVU3JJd1A4VWdDNGFwMkFFMjBMSTNuQ0EwdzUwRUgzVmxpT1RfZTFaYjNia1NEZNIBqgFBVV95cUxQOEl0MHZNTkxrT0V5aFFlMkVodFhQUzl0aDNnZU0wZHNCOFAxeDJFVkxUaWdnMXdmeVdLVnpERmRVdXR0SGZTTl9DeWVmRzZzSDBKQS1USkF3aEs1MTVJQlVPYmtoMXUxQnNrOUZzVjhBVFN1UWJuMDNuSUhhLW9EcFEyYzdPSmFqeEFibXBxbnVzdXN3cTBDMkRlc2NWcUlCb0NQYm4zdXFxQQ?oc=5",
+      "publisher": "Cebu Daily News",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "6982a9c704b9",
+      "title": "Acquit or convict: How senators voted in the impeachment trial of Sara Duterte",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaTNfODlQaW1zQXE1M1M4Nm5mYWFnSXlxZTQtcVhzbW9YNHFHMTZjRnFWT1lpQ0pNajdmQmRSZC1fUUhyQ1k5dTRHMWtNN0I1UUJyTXhVRkhGdkoxREU2Q3BtbzU0dGhWWVhKdndFR1FkZllzbGU1ay0xYktpcXJwTTBUZDlScmVRQnE2QTdNdmxWemdsUFFSR2llbGdQUS1zbG5yWVRIb25lNVFDMWNxSg?oc=5",
+      "publisher": "ABS-CBN",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "1770a1470fbb",
+      "title": "Sara Duterte impeachment: Pro-conviction supporters camp outside Senate",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeDNjazJ4ODBqdGRuNzc5QTNlT1ZNcTBkSEV2VFZ4cGdfM3NyTWhDazN0TGdsenczTk9sTU5JbUdLR2s2UDNJNDhqajhOMS1WY3YtWjJKNU5NUFpmWS1oUVhmTjJaUVN6UEpMUldWekxwWDljQ05jSVdIdHVtRGZSMEgyTklKRG1saWdSUkVNY1FjVVhqYU00WTVlQ3V5bks4b1pwQnlGbHJkZlhT0gGyAUFVX3lxTE9OTEY1UjVmMEVmYkMtVXIyYWpDdGU2Mk9FV3o1LVJmb0xYcjBNRXdFemV1RG8tVVVabWpoYUM2bDgtZmM3VHR4c2RZeERRYnF1dElCY0RiYVlyb1Z6UEg4a0x6X1JNc05XTEZlaFVkQ1dqMVFHZ3FFQ2FxM19lN1VxRm5WZmtzVDZmbE1QUE03X1pNdDBTeXFCaG9tLUlJT09PU1NGeTBVcTRUOGFCckZNVEE?oc=5",
+      "publisher": "Inquirer.net",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "6d1e9ec8700d",
+      "title": "WATCH: FULL - Senator-Judge Lito Lapid explains guilty vote on VP Sara Duterte impeachment",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRV84STFBRXByblpRc2l0UnRiOU1ESjczZVJycU5jU3hfeXRpT2RwdC1KMHREclFGcmJuX3N6eUh5TUFFNE5CTWZZZHV5Mmc5eVBMTDk5VmNheDh6a0hsY1kxdkVheFFNc1N3TGtmcXJ4THFkVVNheXhId0dzMnZ1VnV3cW5CWVl1bTJJUjhVMmpqd2tNY09wQ3lqajREd0NpeUdKMnZlTGpSLTgxOU13M3VwUURxa21DYVZ1Q3RROGhoMUJpRS1TQlphQnNBVWplekpV?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "4b6520aed4cc",
+      "title": "Sara Duterte impeachment verdict a political judgment – Hilbay",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb09wUF82QnE5Q1JINnpQUWM5YXVmY1NHNi1xSmZ5dWdiOF9NLWhPOFZoMDl5X09qTFRfNG5fSGtUTGFlZVZNUnFhNlB1cFhPUWZhVFNJa3A5aWxiNGljb2V2T1BtOHppR3BUYWM4ZGtUSlhNVm9uZEF6SnpRYTRralpHZ0NwSmdsem9ET3NBUWR2cWFSWXZ6a2JIRFprTDjSAaQBQVVfeXFMTzlBRWFPbkJuWEhJTUZqRkdRSWNlSHg0NEhseWhRRnA4TWRqanFMLXZuU0FCczdwNk9IXzM3YzhMTEhINi1pWi1GdDV6OTIxajctM3RFT0Q2Tnp5U2g5YUM4a2ktWDEyY244OVVnWE1xcnJCUEgtekNQQWVORy0tS3ZWUlpjNTNhQWt4T0RGa19wcWo3aENtYWprcUhXUmsxeGk5QXo?oc=5",
+      "publisher": "Inquirer.net",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "46108ab2a3cf",
+      "title": "Confetti rains down as supporters calling for Vice President Sara Duterte’s conviction celebrate the Senate impeachment court’s decision. Members of the House Prosecution Team and several House leaders also greet the supporters following the verdict. #VPSaraAngHatol | via Jun Veneracion/GMA News WATCH THE LIVESTREAM: https://bit.ly/VPSaraDuterteImpeachmentTrialDay51 READ FOR UPDATES: https://bit.ly/VPSaraDuterteImpeachmentUpdatesDec17",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUGdnT3V0ZGpGU0VGcVpNSjNHV1UtSnVJMTVBQk5VT2NMajRuR0hGVGVaMElvbkdJTW9fdHJsX0ZyZk5NNkM3WnB4X09aZVRhYTFRZk9FbE9oYmw3eWtfTTJSM2ZQcm5NWWZOOThmSHhfVnFKR0RUZFdTMG1EN19paTMyUW9HR3ZoODJBaFltRGM2YUV6SkNmUUxYWkV0SWhoeTl6X2c4b2gyNEdhalRmTUpWQVV5Z0U4a0Z1VTI5SG12NUEta0c0SV9qYU9lTEJ0NHNINw?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "d4d59eba752f",
+      "title": "WIN GATCHALIAN VOTES GUILTY Senator-judge Sherwin \"Win\" Gatchalian voted to convict VP Sara Duterte. #VPSaraAngHatol Tune in to the live coverage of GMA News on the impeachment trial of Vice President Sara Duterte: https://bit.ly/VPSaraDuterteImpeachmentTrialDay51 Read more for updates: https://bit.ly/VPSaraDuterteImpeachmentUpdatesDec17",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcGtSckR0MGlPM05EQ3l6SEZieFlvbVR4OGdTVjdSWnB0dGZpcmZIVEdpTk9oeER3NUF4WG1qLTVERzl6U1BmVGgzc1JydXgybkJsRzlfbkYwaVd2QWRORXo1N09hTUhHTHpPYW5seHJ5VnlHbGVpSUk3Ym9IZ2U4ME1PMnU0Z0VrYm1Ua2VVNjJEVHNNVjF6bmNQLUVndnpOM1BXZjV3RW5xNV9VRHp6dFBhenRhdnExSXVHWnNmdEszbUYzcEJDMk5iV3l4ZGZXc3VJ?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte",
+        "win-gatchalian"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
+    },
+    {
+      "id": "244993b04790",
+      "title": "Mark Villar votes ‘guilty’ in Sara Duterte impeachment trial Senator-judge Mark Villar votes to convict Vice President Sara Duterte in her impeachment trial on December 17, 2026.",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR2V0LUNGVXFua0o1NEJDOU16cnY4UktmMEFZSmd3d0JiU1ZsT0U0VzV6WERqN3N6VW1uMzFvblpXRHpjcURUd1haRklnX0JnQVNycWFtUDV1bzF6QS1jdGtBMDlNeV9Va1NNZ3FvWGZxX04wZUxXZHJrRnFaeVBUMWhXanpkaV92OVNiNmtJV2xEWTl3ZW5yWTEyYXVqYzc1bTRfcFJqLVNvWEZsVWY4QVpvc2xSLVhsMzJGS1Z5R3NrbU5fZk50QVh2N1pMM2s5MU54SFg3TFZFeUJ2?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte",
+        "mark-villar"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-19T01:24:25+00:00"
     },
     {
       "id": "22f1001f49f5",
@@ -3022,739 +3747,6 @@
       ],
       "feed": "gn-impeachment",
       "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "b4d625455216",
-      "title": "LIVE: Final Arguments of the Impeachment Trial of VP Sara Duterte | ABS-CBN News (December 16, 2026)",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdmNPdElMWXVUaDZWbE5yYS0zakYzcHkxT3ZpLXB3dVIxbGlvc0tWMnh1d1VUX21LcjdRVVNjMnIzTzM4QVBSTm8tVGZHN0hiZzdXVzhORkJ3RVltb2podDliZVMxOENaMEtrNnhaamRBRjZRR3FUVm9BX2JWV2t3RWhGS1hmQ3NYalZxMlh1dG8yenM4c215dG1UbnhsRHFZM2Rnb2JtcHhZYXlWeU5JcnU2aTRZSVZ0MTVGbU56ekJyZUFvUTF6ZUJFUUlvSHFPU3VOLU1wR0U1YkpGMU9V?oc=5",
-      "publisher": "ABS-CBN",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "dfd4da13978d",
-      "title": "Some military units on red alert ahead of Duterte impeachment verdict",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVVGMXNOX194ZmRWNHpRdUxBc05IQ1hLek82QTVtckZFRFdpSHhHQTVPWHMzR1NHZ2ZWN2FkWXBqVkpkQmpOamt0Qk9HcHNrYXNEMFphbzJhVGNFX2h2bE1ocm1MUVc5N0lOUGFWZFdnZnNVN1lmd3BJaFBkdnFtbDRnbmZpZm4yY3hWTThjSHFPUXphTkRxSXBGSkd2VVRUanEyZUVMaGIzTEhWdVpDcU1hZno2MUlw?oc=5",
-      "publisher": "ABS-CBN",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-impeachment",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "1b43f2bec3c6",
-      "title": "‘PLEASE RESPECT MY OPPOSITION TO THE MARCOS ADMINISTRATION’ Vice President Sara Duterte issued a statement calling on the public to respect her opposition to the Marcos administration ahead of the Senate impeachment court’s verdict on her case, scheduled for Thursday, December 17, 2026. The Senate is set to vote on the remaining Article II of impeachment, which concerns allegations of unexplained wealth. The verdict will determine whether Duterte will be acquitted or convicted. The impeachment court is scheduled to convene at 1 p.m., following the presentation of final arguments by both the prosecution and defense on Wednesday. 📷 Inday Sara Duterte #AllYouNeedToKnow",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcE8tX0NaaGtrZEVJSU9jckZveUFmZEJNa19wNlduNnQwT25FcHl3ZC1TZG84SHhlVmU2Sl9hYWVvX0o2cjVTZ1hTRF8tUG5qZmxuWHVfZzd5Vm9zQXFqVHR1aEJoT1NRWi1lVWhwTHNjMzBwWDlqdUZ2SVMzNHFNalJaWEFXWl93ZzRRSUlyenRVQnZOTFJYUEVQSW1iNWpWX0tSZFJuODM5NE55V2Z6NVJDd2hvblFtOTJJQTVmVllLNWVUMnFHNTFmZmVsUTQ1NnlQSEswRWU5UFludzZnZA?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "b0aa9db5c853",
-      "title": "Duterte impeachment trial: What prosecution, defense said in closing arguments",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcG5LV0xlNjZxRm1qc2hkMGxBa1BXV01yQUNnaEtMUUpqbGNhT3RnZW53QlNnUkNYNURMeExlRzVyNXVKUWxVb2tyR1l0VW1Fc21nYV9WUllsQlBGLTZXcFNsRWNYblpiNzdvekc0QnhueHpZSW1HTzZiUWZna19ZRXRXSEtfazB5QnBadFkzY202UnYwSnFmUWQ1MzFHRTRsR2IwQWxIUFdmbUh5OTVvcmE2V2wtS1VDRE85cmNtdTVZVmYyOUZhZQ?oc=5",
-      "publisher": "ABS-CBN",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-impeachment",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "c9a6a418a80c",
-      "title": "NBI Deploys Agents to Senate for Heightened Security Ahead of Sara Duterte Impeachment Verdict",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUE9rWTFTR1lCOGd3RE9tYTA0V3A1cHlwNEFlOFh4RFBaeEhqSTlPY3RSWl9Ia3N2TXRRN3dLSlpUVFZPbW45eVJzUUhKdjFTT0xnSW9JX1RFMVBTTWRJdENfbHRkWXExUEx2SW84SmFSWFBRaTA0eG5kQ2JhQTViczlLNlV0TVN4YUljYlB1VTV0Qk5jUHc?oc=5",
-      "publisher": "Daily Tribune",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "b7b7a22012a7",
-      "title": "Lead defense counsel Sison says prosecution failed to prove case vs. Sara Duterte",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1012841/lead-defense-counsel-sison-says-prosecution-failed-to-prove-case-vs-sara-duterte/story/",
-      "publisher": "GMA News",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gma-nation",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "60a166470e2e",
-      "title": "Palace: Marcos busy with work to monitor Sara Duterte impeachment trial amid Dec. 17 verdict",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1012817/palace-marcos-busy-with-work-to-monitor-sara-duterte-impeachment-trial-amid-dec-17-verdict/story/",
-      "publisher": "GMA News",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gma-nation",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "cc8c7c152ace",
-      "title": "AFP: Some units on red alert ahead of impeachment court verdict on Sara Duterte",
-      "url": "https://www.gmanetwork.com/news/topstories/nation/1012806/afp-some-units-on-red-alert-ahead-of-impeachment-court-verdict-on-sara-duterte/story/",
-      "publisher": "GMA News",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gma-nation",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "f5a314d676cc",
-      "title": "Can Sara Duterte be removed but still run for office? Charter framer says no",
-      "url": "https://www.philstar.com/headlines/2026/12/16/2577238/can-sara-duterte-be-removed-still-run-office-charter-framer-says-no",
-      "publisher": "Philstar",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "philstar-headlines",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "7a2b8b10d9bb",
-      "title": "Luistro challenges Erice, Tiangco to file complaint over P20-million bribery claim",
-      "url": "https://www.philstar.com/headlines/2026/12/16/2577232/luistro-challenges-erice-tiangco-file-complaint-over-p20-million-bribery-claim",
-      "publisher": "Philstar",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "philstar-headlines",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "03009b8b7752",
-      "title": "AFP on alert for security threats ahead of VP Sara impeach verdict",
-      "url": "https://www.philstar.com/headlines/2026/12/16/2577235/afp-alert-security-threats-ahead-vp-sara-impeach-verdict",
-      "publisher": "Philstar",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "philstar-headlines",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "68c9c578d7a7",
-      "title": "Luistro compares Sara Duterte to ampaw: Hard on the outside, hollow on the inside",
-      "url": "https://www.rappler.com/philippines/luistro-compares-sara-duterte-ampaw-closing-arguments-impeachment-trial/",
-      "publisher": "Rappler",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "rappler",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "d304e0a1ac6c",
-      "title": "FACT CHECK: Robin Padilla not prohibited from voting in Sara Duterte trial",
-      "url": "https://www.rappler.com/newsbreak/fact-check/robin-padilla-not-prohibited-voting-sara-duterte-impeachment-trial/",
-      "publisher": "Rappler",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "robin-padilla"
-      ],
-      "feed": "rappler",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "aefec4f27d72",
-      "title": "SPECIAL COVERAGE: Impeachment trial of Sara Duterte",
-      "url": "https://www.rappler.com/philippines/video-special-coverage-panel-discussion-impeachment-trial-sara-duterte/",
-      "publisher": "Rappler",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "rappler",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "adfd4302c512",
-      "title": "Business group supports Magno’s 2028 Senate bid",
-      "url": "https://www.sunstar.com.ph/pampanga/business-group-supports-magnos-2028-senate-bid",
-      "publisher": "SunStar",
-      "date": "2026-12-16",
-      "topics": [
-        "candidacy"
-      ],
-      "people": [],
-      "feed": "sunstar",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "c01a34bbad29",
-      "title": "AFP places Metro Manila units on red alert ahead of impeachment promulgation",
-      "url": "https://www.sunstar.com.ph/manila/afp-places-metro-manila-units-on-red-alert-ahead-of-impeachment-promulgation",
-      "publisher": "SunStar",
-      "date": "2026-12-16",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "sunstar",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "7124513dfd2c",
-      "title": "ICYMI LIVE UPDATES: Sara Duterte Impeachment Trial (Dec. 16, 2026)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPV0J1RHlKNnJHZ1lRc0Vic2p3ak5wc3dvdWgzTUFZeFQxM1cxVWh0Ry1QM0E4TDlqUUQ1X1kwcjg5d3Y2SlNQRGJPZ21yOHBPZmFmWXFYUzh0QUxhRDJjemxEV21PQzJCay14a2ExRXRiLVp0ZHlHZGFRbTQzU01wN1RhM0F0dkxhUWt1UUViZVRpSXJpNm44aXo0cXZocWV0RDJFdVRGcUg0SEdCeThZNW5yZGJPOFJOb3NzOTFrRnVXcjhO?oc=5",
-      "publisher": "GMA Network",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-17T02:32:09+00:00"
-    },
-    {
-      "id": "bcc5a5d53e98",
-      "title": "Senate impeachment court closes evidence phase, sets Dec. 17 impeachment vote",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWE1aQ21rNWFJc1poVVo5U0Y2Z0FLMWN5YVo4RmkyTkhXQndlNVF5aWZ0TXRsTzhTN3Y1VDVFSjEzVzVLMF9ZX3Frbk9xaDk1OHZseUdmaTN1MEg4T3FZQ0R6TVdpM3FNcDVQa2pXQjBqdDNHelFBMFk0djRDUlUxOVV4aHotZnBlNFBxRW1Oa3JUSUtNSmVJeG5aWU5Ub3dlNHBfbUxhdnpTQQ?oc=5",
-      "publisher": "Philippine News Agency",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-impeachment",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "7b3e55832348",
-      "title": "The Senate is making its final preparations for the impeachment vote on Vice President Sara Duterte on Dec. 17, 2026. https://tinyurl.com/hz8vs9yp | via ONE News",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWEcxakE3aU82UFFzRXduYndtWFY5TnNsSkg1SEJBS0puci15R01wUGkzY18yeFhKSWRKT0hUcTBfTnhfRlFDemk5UkhFdm8zSURoQ1JVTmRjU1hpTGxIbnNJVjBIUkd5RnV6Y09Ydks5dWV0Q3I1VUsyQkFtNWRSelBWbkpvMWdDRVZ3MWd2RzJiNGdxdGZ5RU9KLV9VWWZTN1hjdlRyZFM0NlNOVTF3SlhseTAxaDFYZktjVm14NkhBYVFPSm14dDRnM2lpTWU1Z0ZpdUZVZHBKV1FH?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "323a5b7f7beb",
-      "title": "GMA News. . The Prosecution panel said that they will respect the decision of the Senate impeachment court if they allow Sen. Loren Legarda and Sen. Bato dela Rosa to vote on the verdict day of the impeachment trial of Vice President Sara Duterte. #VPonTrial Visit gmanetwork.com/news for more updates.",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUV93NWpDRXpWdnhuSTR4T3dCM3RxZVE5dmEtZWIyZDBJTnJyQjczWmRmVDRIUTZYM0ZidDVwOE5kbUJHcjg2S0FsMEF6bEt1YlphaHZ2VUhMQTktRFJDZUJROXAxdXUtVXM4VGhQR0J0WHNfblZRMGt0blRFZHE3VzR5bVViTGk3cXo3OWdiUzFMQWQ2cVNfUnl5eTlQU0hVYklfMEZGVmx6dmlJLVQ5RXF6d1ljTjlLUVVtQ2psdEhjSENvZ1k4LVpiNHZuZXRaanA4bA?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "loren-legarda"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "2a806fd7f422",
-      "title": "Sara Duterte impeachment trial Day 50: What to expect",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ3BqX3g1SGRNXzlPUENfSTR2QWEzMUNhNFFKM1lYbDNlbG9YUW1NZ2JIZ3lXX3VnSnZfUkZmVExQbUc2V2ppQWNONkNHMnlZeXY4aTdoQk90bkZVVllQVmtmZVJveXJLLWp5X3FSWXBJQXRoNnNXRTl3X3hRd3pUbzhoblhsdlE4cGUzQ19WeWFaN3BQZS1CeXFZTVdxbHdjYWlkMDhNcE5aS25JNTQtZ1FZRUNWYlY40gG-AUFVX3lxTFBZWkFObnlwaUMyYjRYMmY3eWNKTnNfMG1wRGI5NXJkejYtWEtwdEJnRk9qNTZTTzNHby0xMzdPc0REcUhYYnc4SHNtenFWdHpjUzFxWmxWaHRreXVpOFV6RVF5TkMtRE5LMDJRVG5LNE5WMkNsZWJTZG42eWJTNTdYczU1VTVLWnF6TkliUDJJQ183Q3JtdWF2NWNDYkFYc2dTbW5XVGl5THZKUFE2VEw2c1BwOTZIdG9IN042cUE?oc=5",
-      "publisher": "GMA Network",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "1085808615e6",
-      "title": "‘Case closed’: How falsehoods ran months ahead of Sara Duterte’s impeachment verdict",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWVRteGlFT2c1VTJfS04xcjNGQ0ZDajNueU9CWXNsRGtRVEZhemR2c0xET2JxNFpXRHpuZWpacFRIZjQ3ZXpUMnU3VjhfSHFfeHE0VnluaHRBRGp4Wkhja1N4RWVhR0NwbmxZejE5V0RIb2tpZVJWMUJyZHB5MF9XUGpmUVNHLWNlM3dXYmppbGl6aWF6NDZIeTZSd2w0YkxrZzl3?oc=5",
-      "publisher": "Tsek.ph",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-16T09:52:46+00:00"
-    },
-    {
-      "id": "30b5a84cd704",
-      "title": "COMELEC Logs Over 180K Applicants After Voter Registration Resumption",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRE1Cbm52TGdPV0cwVVVnMnFHVE9KTk5PQW1NUnltOFduZXFSUEdoX0hubTlmcUM4OHppRFVWSFhfQXFRbUlFZ1V5REp0X0xsNTlHZl9udFloZUZ5VEFibG9uMlFrMjJxSmhKY2piMEFBVGJHRk0xV29URDdZdC15REp3bU9kNF9Ha2RPaG1UR3I3OVg1enJGamRzY0g3Vm9a?oc=5",
-      "publisher": "When In Manila",
-      "date": "2026-12-15",
-      "topics": [
-        "registration",
-        "comelec"
-      ],
-      "people": [],
-      "feed": "gn-comelec-registration",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "522d433d0ac2",
-      "title": "ABS-CBN News. . The bicam has approved the P7.2T national budget. Meanwhile, senators are wrapping up their preparations as verdict day of the impeachment trial of Vice President Sara Duterte draws near. #ANCHeadlines #ABSCBNNews",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQQW5fS215Y1BfQWcxOVA4VGIxbTVlNFpBaUtHQ1ZRMVBzWWRXYVVza1pybHNvUF9aRTc0b1g1WW84TnNyMGlIa0VfZUwxbHhydm1CdmVSZ1BCXzRNRmswOVNzNnN5LXd4WWNtZHhzV3lvWGY2SVlXazRYd0IwTkM1dWFFVXE2djVTRkpiemtkVm5HMG8xTV9aR1hBRWpTSTM3Yk1VQ3VnQ3pVQUlMY2taWlhjYjZOSi1GZkZ5TEZvUFZVRGYzX3hReGZGLTNWblZFbVo5bU9kTQ?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-2028-president",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "462d020f712a",
-      "title": "Senate impeachment court admits all evidence submitted by VP Duterte camp",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLWptU0JTdHNFZS1XR3RDTXFSLWFuVUU3Q3VsVFU0MTY4UVNtV280NUQyTzFNQkNDU1cxOGdGMkJUWVFxX0hPX242N2I0cFBuRVV0Zmh0aGFhdFlyVTFkUkxrNkVpS1FULTRFb0VkMzdNSExicUV5RVRoMGxncGFkWDRQVGs0ei1vVHFpS0VXQ2dDM195bTJCOFg2UGdVaGI0X09hTmpVMUw1Q1RJR3RSVmp4THVya240WmFady1JSXZETHc?oc=5",
-      "publisher": "ABS-CBN",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-2028-vp",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "83728d844d18",
-      "title": "Tangere founder and CEO Martin Xavier Peñaflor presents survey results on the impeachment trial of Vice President Sara Duterte during a press briefing in Quezon City on Monday. As the scheduled verdict vote of the Senate Impeachment trial nears, respondents across the country take part in the survey whether to convict or acquit Duterte which were broken down to geographic area and political alignment. A senatorial preferential survey was also conducted with Davao City Mayor Sebastian “Baste” Duterte, brother of Vice President Sara Duterte, topping the list. (Photos by Miguel De Guzman/The Philippine STAR)",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa3Y3X2tkdFBnZFdfMkdxcFBXcmwwZzdZTzhGVV90a29aNE5GSFBDUldpS21sY25tejFDdjJ1VDFzTnAtRWY0YzFSQUhqYnU0QVFWZHgxN2d0NTRQdVdwQ3B2WU9qMVY3MHJ2QzV4ZkFfSHB3MUR6elZiNUY0SlY2NjdqRTBPc3loWWdWX3dhX0Z5NEg5RnBVWFhlbFlxbkJCTTJTdzNzTXlKTl94NHpEb1JNUm9LMk9kaWlKcGhNVXp5a3NRYkdJVmZCSTB4VnRfeDFDODIxX0RPMV94QXRCQXNKYw?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "survey",
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-surveys",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "9d9d8425c876",
-      "title": "Sara Duterte's impeachment trial heads toward a verdict. Here's what to watch",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNXzlmQS1jRjUtVEpONGhidnB5dXNOUWdlSjhEcnNUUDBISlZuZDloaGwzTGhPZHl2N21HRnhsZkJyX0pIdGI2TFFWN2Zzd0JoZUJmV05SYWdqVHFDdkZlYW5sVDVlSFZ5dFRTN1VxQU40S0pmNFRnbkJIbnVCWDJETGZyX0daSTFVYjJCOG1zeWZ0bG5PTlBNQkkyNDBJVUwybVlqSVRwZUlZbmVsY2dkOGVxRFkxd3Q0UWN3cHI2US3SAccBQVVfeXFMTjZrQW9PWWRRYkJpdVBLZVFRaEhoNTFFbkNLcmdxYmd6cXV3N0RJWWJwaE43WTVBZUw5eUJNT3VSNFBCd3ZZSlBZRXpzeEkxUVp5bjRSbFhzQ2NsVm0zT1dtSW1fVlpEMU1CaFQ5Si1RV3FBbUpXZEFGQnYzMjNhcjk2a3lQTjZULU1CUGpmMU1vZDFNLXlMaWJaM2RBUG9MY0dXemhpWWRZcWtZbUhaM3RpZF91d3FtcF9RTFBVckRFZEI5NWU1RQ?oc=5",
-      "publisher": "Philstar.com",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "01a55f9b64e7",
-      "title": "NCRPO on full alert ahead of impeachment trial verdict",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaDkwV1FyUTNaQTBlWUZjWGxMdXBsN3VSVmhhX0c2YkxjYlV0eWMtalUybTNObTFyemptZnFvSGVueHUtc3FiRUFBWDA4ZVB5R2tZS1NWS3I1bnRrN1pSMG1zblljWmpjSEEtcHVCMzdKd1V6UGU2VmlLV0xWZUdueWRnQk9SZEVzdnVjQ3RObFpMMWlRbHpGbU5JVTRvSnNtWUlwbHZmYllwYlk?oc=5",
-      "publisher": "ABS-CBN",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "2af8c7f01a22",
-      "title": "Sans TRO, Dec. 16-17 impeachment schedule continues – prosecution",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNM2IzT2NCcFZSLWRMSTY3ZDRPczFVSk9xb29ELTlvRlNGYXVvN09Nd3Qwd1RIemJrQlJwSGE1MFpsZHAwSUlpQ3doNFhfV0h5QlJvZGdhMGNxRzlwVERxZThvdkQzQTUwNHp5ZjdQWmppVExzVWxIc18tX3lmRzFENDktSV9zZHRWU0ZKNlZ3LXpON1poUUJN?oc=5",
-      "publisher": "Philippine News Agency",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "d8a6a0913a76",
-      "title": "KEY MOMENTS IN VP SARA DUTERTE'S IMPEACHMENT TRIAL The Senate impeachment court has set Dec. 17 as the tentative date for senator-judges to vote on whether to convict or acquit Vice President Sara Duterte. As the voting nears, let us look back at the key moments that made the impeachment trial. Read more: https://www.gmanetwork.com/news/topstories/nation/1011719/impeachment-court-eyes-verdict-in-sara-duterte-trial-on-dec-17/story/",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX1lUcUgzeC1pYmZPeTVXaDJWWWk0cEt1T0hGYTBpbWNFcmFNSkFVeUZWZE12TWZWOEtIZ0FobTRoeDV4bVFZTUljLUhEMEZQMXE4bW1jUEJXSktjYWM1bXZnclRXZmhsTklpWTFVbGtEdndpeE5GXzd3ZGx2bUFDMmFIWk1kQ3pkX0VBUGJIMGpzUTk5NkVUZ0pUN2g5dW5DMFZRZko1S1dscng4c1RUUWl3X0V5blBLYVZLX2RXQXJpUjR0N2dYMTN1bXI5bnBkZjdXUw?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "a6c065224946",
-      "title": "Senator Loren Legarda on Tuesday raised concerns over the legal cases and threats faced by senator-judges during the impeachment trial of Vice President Sara Duterte, saying these could affect the credibility of the proceedings. Legarda stressed that no senator should face legal consequences for their vote and that the verdict must be reached freely, without legal pressure or attempts to influence the senator-judges. COURTESY: Sen. Loren Legarda/Facebook Visit gmanetwork.com/news for more updates.",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM2dlcVpVYWhMNURuQ3dWdm1jTUcwdGpMSHJTVEhPbG5SVVdRbmRXREhoSDZ6aDlwTUNXNlZxUFQtbzk0RTk2cXR4eGF4LS04X1FzZV95OHp0OGYzaHU0TlNSXzFFVEpHclk5d0RZTi1SNXN3YVlwZjVldDBxMEVuUjlVekV0dkItZDV2MnBsSzc2c2t4dTBuUWFKXzM5V1U4NzhaUTJUOTNWcHhUZVZGT0FKeXFPdF9XN1JwUTg3cGJacFB3dHlKZksyZVFqTWFXQmN3?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "loren-legarda"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "fe5af53c1b95",
-      "title": "The Department of National Defense has not monitored any immediate security threat in connection with the upcoming verdict day of Vice President Sara Duterte's impeachment case. In an ambush interview on Tuesday, Dec. 15, Defense Secretary Gilberto Teodoro Jr. said the Armed Forces of the Philippines is coordinating with the Philippine National Police to ensure that no untoward incident would occur during the proceedings. Read: https://www.gmanetwork.com/news/topstories/nation/1012704/teodoro-no-threat-monitored-ahead-of-sara-duterte-impeachment-case-verdict-day/story",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeEhwaU9taXNRVXhHeWtjZFBLb1dPUVliNUdRcTdLMXl6LThrMXdub3lUU2V6Mm14QkdMZ3diN0JmVUxCQ0NIQ0lmQ1dRaUJmSlFaZW1Hbl81dHZSY2JLbjhGODBMR2pvUXR6dVREZWpKd2RWZTBmYWlxblRZWlhpYmNDVktrWUVtSVZ1bU03TW1leGdLbHFOd2xJQWdiMTQtdW90Y2JJbG96WnY1MWtXUWhpQXhkS2IyTzdCdERhLXV6U0UyTFhyR0Q2U3JtM3ZRM01adw?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "8da73474c859",
-      "title": "ANC: Senate suspends Dec. 15-16 sessions ahead of Sara Duterte impeachment verdict",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTFnSzcyWGE5WkZFcWpLYnJQRDJQM2NjV1BZQ2NXNEVxMDJlWG5rcUZqTDhOd2h2QWd4SFdSSjNBbW9VVEFvQks2cE5lX2FxQnlQR1lTM1ZSOTZfVUhwWF9tS1Q1ZkRKNGFHY2dGVXc5cmp6Q0VFYVhlZGxjSHEwNDhhX0R4V3RiSDJXOUEyb2FNeUVKcnZ6WXptbUZoX01FY1pPd1VsZ2JyN01vaURHREFtNFA1NDY1Q0RjNUtJR1hhQjVzQVNma1lQTQ?oc=5",
-      "publisher": "ABS-CBN",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "c30e1d86779a",
-      "title": "President Ferdinand Marcos Jr. will accept whatever the outcome of the impeachment proceedings against Vice President Sara Duterte, Malacañang said Tuesday, Dec. 15, as the Senate impeachment court prepares to deliver its verdict on Dec. 17. Palace Press Officer Undersecretary Claire Castro said Marcos would continue performing his duties regardless of the Senate impeachment court's decision. Read: https://www.gmanetwork.com/news/topstories/nation/1012708/marcos-to-accept-whatever-outcome-of-sara-duterte-impeachment-trial-palace/story",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSG5NMmhIcmVOSk1kcmM5dDlfMjdPdTkyN3BsSXEyQUppSXg3ZlBxb0c3YkQ0UjNKajNFcVVNRERzemkwQVRZWjBPOVZqcUZsTFUxd0VuNWRETTdfNEhrM1B1M2Q2d0tSNkZXZV95UkZHMWhjV2ZYX3FvT01md214aVNBUy1WdVA4b2lmTHRvS0IxVF94cEJ6WEt1MXJUalktN1pSbkZkSmQzSFJ5cmpuYlVEZEZSTGJ6MlhzMVhsZkhpTEVFU2JMYlJRa3NfUG9zaUFV?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "a6ef68a2a875",
-      "title": "Marcos to accept Senate verdict on Sara Duterte impeachment, Palace says",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOakpuWmNFell0bC1idkU3cVJUcnB1TkZhYWhBUGRFQW1pRWZ1a0E5cnFPZFZ1WVc3akdnU3ZPcjhDNTZmd2JBU1FQVzRmdjdqZnEzelhZMmduYXU0NVRKckxfSTlLRXZ4RnVIaFZtQjFxa2tXSEtVbGMzLWh2U0VNNFdOLUk2VWRFMFM4cXBOV01JclNzNzl5dlIyT3R2UWZqVVZBUVBjdjZ5NTVINmF2MmRB?oc=5",
-      "publisher": "Philippine Canadian Inquirer",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "e64dfbbf5f45",
-      "title": "‘WE WILL LEAVE THE DECISION TO THE IMPEACHMENT COURT’ The Prosecution panel said they will respect the decision of the Senate impeachment court if they allow Sen. Loren Legarda and Sen. Bato dela Rosa to vote on the verdict day of the impeachment trial of Vice President Sara Duterte. #VPOnTrial Visit gmanetwork.com/news for more updates.",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0RkaDVTNHN3ZEJoR1k4cnZFX1gxZ2NDRzZFeV8zVnBvM3RkbXg5TUxRY0lraTFrOWVaM1YycXZac0RkaExYWE1Vbm4yUWFRa0ZxYUYwbjQzUXd0cWhwUmpGcjlmV3dkWmdQV3lLTEZ0NG9yMTYwOGxFY3kwVG9hcGF3QURZTm9weV8yRXNxc3ZwWmVGTHlESjhpRHFGU3k1c1AwallObTRQVnJHSHRHcFRacXQ2akRnUS12eVY1TWptNklBN2s2MTZsOTNVdnk1Z2o5Zg?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "loren-legarda"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "dee63bb6992b",
-      "title": "A GROUP backing Vice President Sara Duterte said she needs just one more senator-judge's vote to block her conviction, days before the Senate impeachment court votes on Thursday, Dec. 17, 2026. FULL STORY: https://www.sunstar.com.ph/davao/vp-duterte-supporters-count-on-one-vote-to-block-conviction #AllYouNeedToKnow",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZ3U3Um9JSkpiNlNmSkNUc0hWN3V0NjNZcmhDTnJqejBTUFpyR0FxWlVZVTA3aWRVRG1UYU5oTmN3Q2dwX3RHYU1FeDUzU25GVkdNN21TaVRrdy1JOXVUaXpuNml0WlhGNnY5LVlnRDlDaUNiTlpLZEVha29IOHBiQWxUU3BIblQycUJGYldjLWcwOEkyTDNnNEpVcGVYbUwxLUplMXRNaDBQVVRPUXpjdDV5SXJ5OUxaVUNqTzdoOTFoUEw3amEtVEFxMENIMTZZVmswZnF4NU5kdWJEcHdZ?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "9e44a0e64b5d",
-      "title": "NCRPO raises Metro Manila to full alert ahead of Sara Duterte impeachment verdict",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdkktQ3NfYS10dGxiUmZmTE9SYmdCX2JfYy1wWVJMQnQ2STlyR3JUVGJld2dmYWVhd0NQMzJvRDV5WW9SLW1lUHp2Um1pSWM2Um9OQlMxZENhemsxanQ0aWFxSm5xOFQxM1l0cmxlX3duNGxuV01ZZWxnOTVUd3ZUb0lSeFZMRlFWaVUzNFRhM1VjTHhobUhMeGI0Q0tIQ0pKal8zUGliOVViUlExZjA0RWRDbzh5YXBVRzBUU3RkUDFrVmxHZjFCQtIBzwFBVV95cUxOclg2ZDNoVkstM3lnOW9NLW9kM0NfYXlwVVJrWHlCZTRQZmtYYnNQQlQ4OTVBamlpLVNCb0VqN1N2a01KUDI2M0ctUE1RQ1RwLXdCT0dVTm5zbzVUV3JrY2FISFFwZWUtZzEwdTJxYVJoQjhkQ1Z4Z1FIUUNkdlBFSEJnZDY3M2hNbkNmN0dlZVpXb1A3OU9IUGI1UWdlUVAxcFRhVnpMd25xRTZrMGNyZTRVbFhOZXFrdDMyRzdOQy1paFVpT3RGOW1qZWZoR2M?oc=5",
-      "publisher": "Philstar.com",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "044bb693a06e",
-      "title": "House Prosecution panel adviser Ace Barbers said that the difference between political persecution and legal accountability should be distinguished on the matter of cases against the senators. This came after Sen. Loren Legarda raised concerns over the legal cases and threats faced by senator-judges during the impeachment trial of Vice President Sara Duterte, saying these could affect the credibility of the proceedings. Meanwhile, House prosecutor Joel Chua believes that the senator-judges will vote based on what they believe is right and on evidence presented by both panels. #VPonTrial Visit gmanetwork.com/news for more updates.",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSTg2MGkxVHZGSVByanZfUGtmUXFjcDA5eXRhUXdRb3pjM2RvNnN2c19EX054SEd2R1o0QUN1MDdnbTllRlhzMXN5bmhWU0ZBZXBvR2Qtd2R1eS1FTHdCMW13WGZySmFZS0dIVjVzZjJaR1BuaUczRDdsOGpxbkpuUG5DMkJlUkJ0YjljWlN0YWV2eVBfMGdkdkowUDM3WlVKMmF1TUVWV2lCQ1Z4YmRNZmdyN3VaR1FMaHdqeG9IeUxjRldYLVFmVk9WTGVnbGRKelRv?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "loren-legarda"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "9c93ac4969f4",
-      "title": "Any decision by the senator-judges on Thursday, Dec. 17, 2026, in the impeachment trial of Vice President Sara Duterte is deemed final and can no longer be appealed, according to retired Supreme Court (SC) senior associate justice Antonio Carpio. https://tinyurl.com/y6y9p266 | via ONE News",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeUl1eUJSSW42YnU4UHM1Rzg3bWlkWVE5VXNhWlJfeVIwcGtKVlBrQktyMHZKbTV1STFmMnJLZENWdjJTMkZTT3ZnMzY1MC04V1JvTnpSRkh1LUtCNl93UTRNMm1BZU5mWlRkczdBUktDbVE2TWIwc1I1MTZHOXdCSVNBR0JWNkVvMFUyZVJ4TTF5NzBZOERMMTNFYTBfRE8yaE1oM0NCT3ROblMyYTlteFpaX0pEdzRUTWRWQ0k2NndkeWs1bFlUMV9ORGpQeVhHX2NVTENldXJEM1lOcmc?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "7b8677fd868e",
-      "title": "LOOK: Senators Robinhood Padilla and Bong Go file very urgent motion for reconsideration of Supreme Court ruling on threshold vote, political question in impeachment trial two days before the Senate impeachment court votes to either convict or acquit Vice President Sara Duterte. #VPonTrial| via Joseph Morong/GMA News Visit gmanetwork.com/news for more updates.",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWmRwR0NjZy1IOXVwb0JzTzR2R0N2cU5ma1Y5TmFVdl8tMXJjUk40MXdkYjcycF9PNGUzUHVfb1JBNDgyYTY4TW5PT2RXT0pvcEt6SE9IdFhwRGpleTZDaHBROV9pQ1VkSm13ODk1QmtWLXdLeFhMZ0xVUC1uTGtTSjJlT2ZjbFhhUnl6RFpab1lOVlRUdV9vSC1YMjEzTDJoRVJ3aEl1V2ZDVmNVRUphWkVBellCQXQyNGxWSU5VSDVKTWdDdmJYampkMXJ4R3NlV25YSg?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "bong-go"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "af2b0e3943d8",
-      "title": "NCRPO Acting Regional Director Police Brig. Gen. Christopher Abrahano and Senate Sergeant-at-Arms Alfredo Corpus inspect the Senate complex in Pasay City on Tuesday, December 15, 2026, ahead of the scheduled impeachment verdict on Vice President Sara Duterte on December 17. | via Maria Tan, ABS-CBN News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdVNrUlVzRXRZUWNSTlp5TWVWTVhnMkpNSlBHbnVWUk5KbXJkQXV6SzV3QU0wd2taRmw4YWZCODFwZW56NUJ2b3N6NnY0ZmdTbkd6MmtmeEp3amVhMjZxODN3QlJ4SE43OHZsVGROcVVkUS0ycENPcUpndE4xdXRIXzdXc2cza3pMRVBoVThLM1A2UVpnd0N6Y3dwVWlFQjQ5TU5tam4xNjdDQjNBQmN6bGtNWjRBQk00aklFWHllcVU0Qm1hbXhnQ3E2Vkw0eDg2NVRtN2p3bw?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "c5502c9968e9",
-      "title": "‘NO SENATOR SHOULD BE PUNISHED FOR THEIR VOTE’ Senator Loren Legarda released a statement on Tuesday, saying some senator-judges faced legal cases amid Vice President Sara Duterte's impeachment trial. “The cases against senator-judges cast a shadow over the impeachment. For the verdict to stand, no senator should fear legal consequences because of where they stand,” she wrote. Recently, the Sandiganbayan Fourth Division has ordered the arrest of Legarda, her son Batangas 1st District Rep. Leandro Leviste, and former energy secretary Alfonso Cusi over plunder charges involving alleged irregularities in P35 billion worth of solar energy contracts. “I have experienced how utterly false and baseless accusations weigh on senator-judges. No senator-judge should fear being targeted like this,” she added. (Facebook/Loren Legarda) RELATED: https://tinyurl.com/3d9nfh8c",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVEw3UU03VURoaUZPOElkU2VkMUk1dlRGYTZ6MURxUHA4alZXNE9xaHFwUGVPTXRGeHRfSlk1bDB4ZmkyeFdkUTVmTVp0QXJvMTJJRE5XWktyN0xwMTltMHlpaEZJcDVDRXo3eUMtZTJKNUs5ZWJwOXA1OG9tQjhNWUdORHJNdzg0VV85aWJFTU84Tm5qYlJvb3JCM0p1eXdjUWZOaWhUcHFhZ3BBYnFhaVlwXzkxRTNwSVhNb1VieS1zcEpVZTJBc2l2S1NmRG5lLWpXcWVScU5hTUxXV2c?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "loren-legarda"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "1d3cba856577",
-      "title": "Legarda: No legal pressure should taint VP Duterte impeachment verdict",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTzdSY0xIdDcwdkt3OVpMSWk2dVhxUkd2R1FnZUp2SmpOLVVpQXRGNC15M0k0VGczblFVTHEtRUR2bUtpTHVSYWMwclZ3YV80NHBqM3hjdzdqdGFZYThRbFUyWDl0bjhZblVOQmtteXdocF9ISlN4N3RQWFBQWVhIZTI4WVBLSFl6MmxrVkdRSG1SYmtpcG9TckRkWHFzMDA1QVhPS2tDdzVwQk3SAbABQVVfeXFMT0czNTg5WWN5UEEwa0lfdHVBb1U1a1BtUkNHNW9ZOU50QkRfVFBya29YdmJMNnFlQ3g2bG9pZ1kyb2ZEVG9xVVRCN3MwSFMtMnlRa3NydUYtNF9Yb3hWYTdhckN0WUFlU284TUlGWFFrTEVHUS1iU1I2OEJHS1BDQVdxNDd1VDBPcDYxV0JObFYwMUdDTDNJNnFNR1o3elQ2WVhqNzlDUXFrOW1jd25td3Y?oc=5",
-      "publisher": "Inquirer.net",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "192fb361c192",
-      "title": "PNP places entire country under full alert ahead of Sara Duterte impeachment verdict",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVkotZ2p3Q216N3RLcHlVemdiWmZSTjhFUl83cTA5TWI0TFNkOEg3dUMwSjFROFpxNjF0N1FSMDRmekpkRUFSTVQ0WXdGSjB3WUpuNzlvTnRlM2ZfNE4wSFVybmZsX3FVVzliUTRMc3E2ZXh0OTg1MTd0ZmVQQmdOR2FUUFlJN2QxdDB2RkMtdlhpaWM5a1dPdkJOSHFnUnpxSURPeFdfc1ZsSU5nd0VaTU9RS3g2dUJxdHdMc3lqZkRRU1NHVTVzazI5YUQ1QzJ50gHXAUFVX3lxTE1IRmtQNXhjQkFZbkRUS0hSWlY4NzhFLUk3c01CcXNBUUVaUmhRdXh0SktnTmIxS2dIcE85VnhIOXE4ZU1TZ2xkUU5KZmJfeEx0M0Z2RW9neGxIZ2I5dUVJeTJwZU5JVkZNOWVlcU8wSlJxMVlSRGUxTy12YWg0LVFEcGxudk1XcDJESVZIT051R181aEh6cm9sc1pHR0ZGOThkYXp2VlNaZG9XcVc2ZjJvRlMyUk5HUmZqb2tTSlZLOERSYWdkMncxMzkwMXVKZFllemxzQ3NF?oc=5",
-      "publisher": "Philstar.com",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "0cc436374b04",
-      "title": "Sara Duterte Faces Impeachment Verdict Amid Criticism of Maria Ressa's ICC Testimony",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkMzN0VRdkZkVVdwSk1zWl9hd3Nubm9RSVRla3J5Rl9yWWlBWFZYVWRVNHd3UVlMRFhGalZUUXoxVHpSNDhBM0p5NDdOM0UtelB4TldPZ2gzZjc5aThKaG9lekFoQlR5VjV4bHRjV0lQX2RmbVhwbFgydmpUVndOYnQzNG0zdlBTVUFkdDZWOXc1S0twZ1ZDdE5ueDdaOThM?oc=5",
-      "publisher": "Daily Tribune",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "f2d9681e2037",
-      "title": "Castro: Bato to be arrested if he shows up on verdict day WATCH: Authorities will enforce the warrant of arrest if Senator Bato dela Rosa shows up at the Senate to vote on the impeachment case against Vice President Sara Duterte, Palace Press Officer Undersecretary Claire Castro says. “Hindi na mahihirapan at hindi na gagastos ng reward para sa paghahanap sa kanya,” Castro says. She adds that President Ferdinand Marcos Jr. is counting on the senator-judges to decide the case based on the evidence. The verdict is expected on Thursday, Dec. 17.",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb3VDQ09KSTNFVHBUT25vdjF2dEpTQzRaZGJiT21HNW9hRnJBUXRYQ21WMWRIMWlOWDNIM3VLajNPMVd1bFlScEwwdXI0U1NxcU1ORjItTzRUcFZRUEFwbEpRMVJNN3R0OFJjODQzM3B2TEdORjFFNzZYOTRiR05hMEVUbGZOQlh1a2RMWVBtaVFjZmkwdEZOUk80dGY4NGF0LTdhV3Rjc3JpekhIbDFSSFdpRWY2SEVOa0JtSktOalZmU0lITENUemJIN3cyYjRpOHM2RnFNNXpxR0k?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "8e2c977b55bd",
-      "title": "ICYMI: VP Duterte takes witness stand on Day 49 of impeachment trial",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUzRQNVVrdk9xRUJ5VVN5LVpGeWxTcWxBV3VJYi1NanM5VXptSVBhWUdIUy1hU1VyeEx4X1RlUDBpUXNJSlVtQWlEX05PNU8zN3lEcW1XX1QxUE02dUtyM3A3QU5YZEJweEZTeHJEQTliTTU2VkVqR0ZreUNvVTctMkhDQ3hoR3NXaHg2OXlOaDhoSXFGWVJJclhmR1B3ZE5XclIzcEFqbHPSAa4BQVVfeXFMTnlRX3l1OFZxSFJLYnJVU3ktTVpXV0MyeFFTN09VeGV0RWlZOWxmQnpIajdFeHdfcXlrbm0yWnNGUENZbmVySHJlRkVRMlZOd1Y1LUFaTm80d1VJMlZ2OE9wLWZ1bnVvVzQwX2pUMmtzcXVYM3ZIc196WGZlaXR3VUk0SnpMQmtUVVBvelk1T0NhbDh5M0hoXzVfSnpiMDRoSXVyVmp3Wm82VnU0Sk9n?oc=5",
-      "publisher": "Inquirer.net",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "a5be9748691b",
-      "title": "Senate beefs up security ahead of VP Duterte impeachment verdict",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTm14dDhaZDZyUnN2UGpzdVVfMVVxTl9kZEJWOTlscFpmTmpjTnpleG1laTRybHNRRDhhUUZTVXlZVnFROXFIeFVjVW1oRThveHF0amZaZ3YxUHdWMDJzMl9UTXlWWnFUdDVxWnRYX29xbWpLTDZZcWc0bFdacGxWSHMtVDl2TVJNUHVSUDhSaE5WeVJ1T25pQ3AtcGFFbzd0N0pKWtIBqgFBVV95cUxPemRPcnkwem5ZSmxtbzl0UVNWV2RsaDkwVjhsZlZ0bmo0ZnBZR05EOVJfaVhjUHVRZGR5WVlCUVBBaWQzV2hKZ2xEa1YwT2JFa0R6WDRianY4Qk9oYmMtaDFuT0ZuZ2l0SjMzQ2hiWVVIVkNHSjh4R0FRWTB3QTdDelpRT0tlMlh6NG9NVFVpcWNJN2k4Y2JhUF84N0c1bl9MdUgzR1k5VTRpQQ?oc=5",
-      "publisher": "Inquirer.net",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
-    },
-    {
-      "id": "0e9f92229080",
-      "title": "ANC: Sara Duterte impeachment verdict to impact 2028 elections, says political scientist",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVnRfbWRmT3MxN1dmYjZRNE9pTTN6MEMzSmYxY3Bhb1lzdE4yMWFmbHcxaGxXMlhfSjRHTHpvUDRBbGhNNjZxeVc2RGNkdUlKcjY1NElJSDZTck16c1kxWFZwQzQ2X0FCVUJGMEFTMFBBbXBJSm5ydmtaSFN5c2ZKbEc1RmJKczh4WXBFOTdoOEdBLUlLdk1oSExLZy1kV3JXZnpqUXdUN0pOU3VDMm56ZFphVlkzX0tvYXU2ZUdGelc2ZUQ4WnJVNHlaT0R2bWlBR1lJRA?oc=5",
-      "publisher": "ABS-CBN",
-      "date": "2026-12-15",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-15T16:04:13+00:00"
     }
   ]
 }
