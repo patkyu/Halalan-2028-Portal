@@ -1,9 +1,9 @@
 {
-  "checked": "2026-12-27T01:40:18+00:00",
+  "checked": "2026-12-28T02:13:05+00:00",
   "feeds": {
     "gn-comelec-registration": {
       "ok": true,
-      "entries": 10
+      "entries": 11
     },
     "gn-registered-voters": {
       "ok": true,
@@ -11,19 +11,19 @@
     },
     "gn-2028-president": {
       "ok": true,
-      "entries": 48
+      "entries": 47
     },
     "gn-2028-vp": {
       "ok": true,
-      "entries": 47
+      "entries": 49
     },
     "gn-2028-senate": {
       "ok": true,
-      "entries": 56
+      "entries": 54
     },
     "gn-surveys": {
       "ok": true,
-      "entries": 10
+      "entries": 12
     },
     "gn-impeachment": {
       "ok": true,
@@ -47,10 +47,36 @@
     },
     "sunstar": {
       "ok": true,
-      "entries": 36
+      "entries": 0
     }
   },
   "items": [
+    {
+      "id": "6537fec98084",
+      "title": "Senate to tackle removal of system loss charges",
+      "url": "https://www.philstar.com/headlines/2026/12/28/2579468/senate-tackle-removal-system-loss-charges",
+      "publisher": "Philstar",
+      "date": "2026-12-28",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [],
+      "feed": "philstar-headlines",
+      "found": "2026-12-28T02:13:05+00:00"
+    },
+    {
+      "id": "25579e509bf4",
+      "title": "2028 PRESIDENTIAL RACE: WHO WILL STEP INTO SARA DUTERTE SHOES?",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOb0xvYlY5amRwZ1ZRZUtvOU5Wbk5zaUxTVy1sbk9nOUhtOU9EdzhaMVI0WHFXOU1WRUQ3VG1vckxDcEU0Q1R6ckphUlZ0M3lnTF9fdldqMUJ1LVlSdC16VV94cXVGS3BsSzVYdXE3VEFzQVVtb3NibEVjZlpvbDlmS3VldGx6UQ?oc=5",
+      "publisher": "remate.ph",
+      "date": "2026-12-27",
+      "topics": [],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-2028-senate",
+      "found": "2026-12-28T02:13:05+00:00"
+    },
     {
       "id": "4c884290e346",
       "title": "Chavit Singson floats Sotto-Lacson tandem for 2028",
@@ -1205,6 +1231,34 @@
       "found": "2026-12-19T01:24:25+00:00"
     },
     {
+      "id": "a164ff2412e9",
+      "title": "PTV. . #PTVNewsTonight | PNP shifts focus to security for holiday season after impeachment trial of ousted VP Duterte",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONW5fTF9NM3RfOGNNY3VXbDBGcm53LURsMFRteWhiTTFiUjZjclhUSXUtSXRzNE9IZTJ5M0RVa3QyX3FVMkRKNmRRY3llbUwzZGp5bWtaQ2ZtMG01MTRPV0hjQnRERzN4ME1yLU1DeDBkbjFaRVJfMzJnUjF4Sl9jQlQwSU9WY2YyWDByTmZTeHpNemZwaXJyY0tzdTl3NlZDWDRCTnhCazR3cjBFMldtUDQyUXFKN1pPRDJSNmM0VzFPekRHRjZMWDVpeUFLMk5Fbnc?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [],
+      "feed": "gn-impeachment",
+      "found": "2026-12-28T02:13:05+00:00"
+    },
+    {
+      "id": "f500d1e984e2",
+      "title": "For the faithful, ‘love of God won’ in Sara Duterte’s impeachment verdict",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZlJxWnQ2MFYwSWFTUkFFYmsyZFprcTEtRXJqam4wNVloaG84LV9TQ3hySzNxdjJOVXdPdktWSkRqRFJ5RTNPNjVPdzNZQ2daS09hVzRHRUE2V3B5eXNMVmlENjM5Vjdxb0JHNFVxbnl1NnBlLWkzYlUydlAyUXhRTUFLSWhiSVgzQm5hVUxEZjc2SDFJXzlQQUt0VElEeHRLQVR4UWh3eG02ZHB1Tkd3M05R?oc=5",
+      "publisher": "Rappler",
+      "date": "2026-12-18",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-28T02:13:05+00:00"
+    },
+    {
       "id": "cd71f9f55761",
       "title": "Comelec sets Sept. 20-26, 2027 filing period for 2028 elections By Ferdinand Patinio MANILA – The Commission on Elections (Comelec) has set Sept. 20 to 26, 2027 as the period to file Certificates of Candidacy (COCs) for would-be candidates for the May 2028 National and Local Elections (NLE). Resolution 11302, dated Dec. 16, also covers those looking to file Certificates of Nomination (CON) and Certificates of Acceptance of Nomination (CAN) for party-list organizations. \"The Comelec resolves to set the date of filing of COC and CON-CAN for purposes of the May 8, 2028 National and Local Elections from Sept. 20, 2027 (Monday) to Sept. 26, 2027 (Sunday),\" it said. According to the poll body, the date needed to be announced ahead as it is again set to move the venue of filing COCs and CON-CAN outside its head office in Intramuros. \"Due to security, structural, and logistical limitations of the main office of the Comelec, the filing of COC and CON-CAN by official candidates of regi",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOejVhM0JMdDd5NWlDY2VnYzN4djVQdW9HdWh2eEJEWkowbmNtc0xWNnZ0aG1LZGlZbVl4WlpTb19uaTltT2ZVN3Z0MjdKQ1pSOXFIR0h4R283cTBTLU54Q1k1azdZTDVzVkN1MnBtbTJZd2xGNzl3OFVwSWFjS251X1BNQWJaRk9BRXZ0aWtEOUdqcWY2U3E1WVgyWTUwWHI1Y1RXTUl2dzZQb296bi1IZGVsWWdqTGxlSkc1eWg4RkdLN29GQVc1MmhEaUxQdHVYcHFyZA?oc=5",
@@ -2060,6 +2114,51 @@
       ],
       "feed": "philstar-headlines",
       "found": "2026-12-18T01:32:23+00:00"
+    },
+    {
+      "id": "a75d05ba6f50",
+      "title": "SARA DUTERTE IS CONVICTED OF ARTICLE II OF THE ARTICLES OF IMPEACHMENT BREAKING: Sara Duterte is found guilty of violating Article II of the Articles of Impeachment, the Senate impeachment court rules. #VPSaraAngHatol WATCH THE LIVESTREAM: https://bit.ly/VPSaraDuterteImpeachmentTrialDay51 READ FOR UPDATES: https://bit.ly/VPSaraDuterteImpeachmentUpdatesDec17",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUkhQZ3ZxQkVUSUxURk03aWJoWDVSdndhMlJxUEFDTjFDeHJqYlB6c3FLZ1hTMHNJX3dBdGVRSXByNGhhX1dDbkRlWlExRnZYZ0FTdWtSNG8tQUd4ak05RFJOWG1lTG1jVlVGcjFxdGpORTFfRVBHZmcwODJxakktd0thMWZPb0Jlb0dUQTVlSms3S2s0UEhOZTAwR3FlSTlVMWRtQ0ZTdXM1c1VKeDY0ZURsMUxoSzZ4UzBEQll4eE43a3pMY3I3LWNwcG9NZ3Jrc1E?oc=5",
+      "publisher": "Facebook",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-28T02:13:05+00:00"
+    },
+    {
+      "id": "4a7a6db6b7bf",
+      "title": "How senator-judges voted in Sara Duterte impeachment trial",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeDl2SmpPZFJTSFJqQjhlS1FWd29ONllCZFc1UHVINEoyREhBbnlmVEoxVHhvZnlsdGpHRF9RbmwyYWZtRS0xeGdNU2VwQTEtYWdZVXgwRmNjNkFPNWcwWDQwWDU5bHBDQlJIcGZuS3VGaXh1bkpGVk1fTmlKWnpOUWNRak92dF96d3BvZk9WOXdGMHJJUG9j?oc=5",
+      "publisher": "Rappler",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-28T02:13:05+00:00"
+    },
+    {
+      "id": "47596618feea",
+      "title": "Philippine VP Sara Duterte convicted in impeachment trial | NHK WORLD-JAPAN News",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA5UndwVlZaRy1iZVM4THVOa1NtRDk4N0tQcGJzR3lzTzZjU05sczl0TERmdE0wVWh6YmtNSFlHNWNPbDE3OXV3bnpsQkdqYWNQeVd5VmFsLXFsV3ZKbmNnRGQzQQ?oc=5",
+      "publisher": "NHKニュース",
+      "date": "2026-12-17",
+      "topics": [
+        "impeachment"
+      ],
+      "people": [
+        "sara-duterte"
+      ],
+      "feed": "gn-impeachment",
+      "found": "2026-12-28T02:13:05+00:00"
     },
     {
       "id": "2c1635386b6c",
@@ -3576,114 +3675,6 @@
       "title": "FULL - Lito Lapid explains guilty vote on VP Sara Duterte impeachment | GMA News Watch GMA News’ LIVE special coverage of the highly anticipated verdict in the impeachment trial of Philippine Vice President Sara Duterte, “ANG HATOL: The Vice President on Trial.” Following 50 days of presenting evidence and testimonies from both the prosecution and defense, the Senate Impeachment Court is set to deliver its decision as senator-judges cast their votes on whether to convict or acquit the Vice President. A conviction requires a two-thirds majority vote of the Senate. #VPSaraAngHatol #VPSaraVerdict #VPOnTrial",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVlliSVpJVmtPUlExOTFqbEpGMnhDME0wMHJ2aU1sS0JTYm9UZWRLMGtKUGF2MUQ4Qm5VcEtDWDVHSWpvMzVHY190eThKVnNuVC1GQ01peE5zSnBoNFRGdmwza3lEdTMxQW1wLWNPR0lhOVV1UHRicFl1cjJsS0lscGo2NVdOcE1ybEVkM3ZlX1NMMG1WTlFldGJlOUJwVkpUVmRxVnNGZ3llLUtzSElIWEt6SFNxRkV5MW5ONFJyaXhzMTE3LXJWeXZRQjBVWkpnX2JF?oc=5",
       "publisher": "Facebook",
-      "date": "2026-12-17",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-18T01:32:23+00:00"
-    },
-    {
-      "id": "24ef872302dc",
-      "title": "FULL - JV Ejercito explains guilty vote vs. VP Sara Duterte impeachment | GMA News Watch GMA News’ LIVE special coverage of the highly anticipated verdict in the impeachment trial of Philippine Vice President Sara Duterte, “ANG HATOL: The Vice President on Trial.” Following 50 days of presenting evidence and testimonies from both the prosecution and defense, the Senate Impeachment Court is set to deliver its decision as senator-judges cast their votes on whether to convict or acquit the Vice President. A conviction requires a two-thirds majority vote of the Senate. #VPSaraAngHatol #VPSaraVerdict #VPOnTrial",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMFloc2pGRnFEeE53SXlCcTJ3YlVhTE5kSFlSVlJfeDk4SDMxWTZFR2l5eDlSR2M0X25Oa19NUGF2MDdoM0hYSW5xUlVpak9NX3QtQ3JZQVlNNkRzRlptZW55My1zNUt5bHpTSEJCTlMzY2FsUV9ubkhpVjRCNzB4WkVkbVFQU0tlb3I0MDdfajdwR2N5d3VLUmhYWUZ1Y1JsZEN0dUJUTW90a2RQSzVWbkRDZkI3R3Nsa2RKc1d6aV8ybFpBbjMweGVpUFpocndjU1Bv?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-17",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "jv-ejercito"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-18T01:32:23+00:00"
-    },
-    {
-      "id": "1bda6a0d9506",
-      "title": "FULL - Senator Bam Aquino explains vote in VP Sara Duterte impeachment trial Watch GMA News’ LIVE special coverage of the highly anticipated verdict in the impeachment trial of Philippine Vice President Sara Duterte, “ANG HATOL: The Vice President on Trial.” Following 50 days of presenting evidence and testimonies from both the prosecution and defense, the Senate Impeachment Court is set to deliver its decision as senator-judges cast their votes on whether to convict or acquit the Vice President. A conviction requires a two-thirds majority vote of the Senate. #VPSaraAngHatol #VPSaraVerdict #VPOnTrial",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORU1qSzVLcExYT2Q1TGw1OHVCT045ZGNNdVhFZmVJcXMyMWxPV0VUNmU0anZEUDFIMGEyVEExYVNWRFQ2OGVlVkZFQ0VFb3FuWTZMSkU0M0xMa05qNllPazRQSVdBS2NFRmo5VUZiajJKMkhRajg4cjctWFpKc2tlSHJ0Z3RVV0tPbmFPbDZRZ0hLYXpKM3FwWDdFRUFDZS15SXFfRHRYTGhTaWcxSmdhVU9yQjYwRFJHNVJLVk42d1BPZkp2QkFaeHdQaF8weUlBSF9B?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-17",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "bam-aquino"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-18T01:32:23+00:00"
-    },
-    {
-      "id": "25ec5d5dc120",
-      "title": "FULL - Pia Cayetano explains guilty vote vs VP Sara Duterte impeachment | GMA News Watch GMA News’ LIVE special coverage of the highly anticipated verdict in the impeachment trial of Philippine Vice President Sara Duterte, “ANG HATOL: The Vice President on Trial.” Following 50 days of presenting evidence and testimonies from both the prosecution and defense, the Senate Impeachment Court is set to deliver its decision as senator-judges cast their votes on whether to convict or acquit the Vice President. A conviction requires a two-thirds majority vote of the Senate. #VPSaraAngHatol #VPSaraVerdict #VPOnTrial",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVkJhZmZWTHozMG1wTkFzZ19IVXk0cC0wZ3NpdTJPREdQUDlCeEpiNmFjUFpYdHZLcUtPY3FNUm5uaHRCWE5NeXRkMTk2cndFZ3QxRHh5dkZ2X2VrTzF4Uk5FQTQ0RmV6OVZoT3VpZnNqVm5tMVBxTU4zZTJOVDFOUGd0TlN5TFc3cExjM1d5U0ZNSGlIY0dSa2VlMFI4ekd6SVhGcW5TOF85cTZfRHlZaFg2VEpQT09YUElhOWp4RHRwNW9IQXN1ajB3Z3ZXXzNJbXFn?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-17",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-18T01:32:23+00:00"
-    },
-    {
-      "id": "188903e9d4ee",
-      "title": "WATCH: Protesters celebrated at a rally in Manila on Thursday, Dec. 17, after Vice President Sara Duterte’s conviction was announced in a verdict on her impeachment. Duterte was removed from office and disqualified from holding political posts in the future after a total of 15 senators voted to convict her. She was not present at the Senate for the verdict but respects the decision, her lawyer Michael Poa said. | via Reuters #VPSaraAngHatol WATCH THE LIVESTREAM: https://bit.ly/VPSaraDuterteImpeachmentTrialDay51 READ FOR UPDATES: https://bit.ly/VPSaraDuterteImpeachmentUpdatesDec17",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPanFsbnRrb2x3X2pRaklSWU81eVZ1dEo0RHVXZVRaTm9kWkowOXlvbGV1elhkc3Jna0RObnpsQUs5WnFPTU1jZW56a3UyX1dBQnJxU1NRMlJEU19XdVg5QldQNzF3UDA3aFd1M2Y1Rk1mUEQxZEM5bVNxMlIxcTR3X2pqakJ5Y21nTG14YW1WcXNlMVJydjB0Z1Ffa3d5ZXAwNHA1TnpfbXRtVTFiUGhYdkFYODNtMWVBWUU3Nm9qcV9iRjVXM0RKdUw0Mm84MUJMY0Vj?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-17",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-18T01:32:23+00:00"
-    },
-    {
-      "id": "2f734ff64f55",
-      "title": "Guilty: Sara Duterte convicted in impeachment trial, ousted from office",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWHlpV0thcEtid0NESXEwNU0yb1paVE9lOHNpUFBjcXhoWmwzSVN4WmplZkJPSWxLQk5IRk9tY2xkYjh4U2Zsb2xTM0I0dzFNRmQ1LWdXYmktTVQtay1kc1RocmI1Z0JGQ3N4QTFYbjJIbGd4U2lNMjhtMXJZc2VRVVFxdzNxZENyVVNPQk5lZElrVWlqd2htWDZNYUJjMkdY?oc=5",
-      "publisher": "ABS-CBN",
-      "date": "2026-12-17",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-18T01:32:23+00:00"
-    },
-    {
-      "id": "17a0ed7ab330",
-      "title": "FULL - Robin Padilla explains not guilty vote on VP Sara Duterte impeachment | GMA News Watch GMA News’ LIVE special coverage of the highly anticipated verdict in the impeachment trial of Philippine Vice President Sara Duterte, “ANG HATOL: The Vice President on Trial.” Following 50 days of presenting evidence and testimonies from both the prosecution and defense, the Senate Impeachment Court is set to deliver its decision as senator-judges cast their votes on whether to convict or acquit the Vice President. A conviction requires a two-thirds majority vote of the Senate. #VPSaraAngHatol #VPSaraVerdict #VPOnTrial",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYjNDd0VDMXZXWWw3ZVhsVnhfY1RnMTlQM21PMm1xdkNXdGtaMjhQaXpmODZ1OTdaUGhQUWc5d0JUWXBuSTZvX2t0YWpWamI4Tzhfank0WllYZGJ1bDdCMFdrcXVJdHVyRU1uUFp6bmgwM2QyUEVISlV3WGxHdl9JOWpRd2d3LUdVQ1ZiVzFfT2lGZ0pxTWVCWm8xQThjeG9LZk9ORnFLS19HTGRPY1RSUzd0OERNUDI1djZhcUIxeHM3WmtfSVNvQ3NCaDdSU0ZfbzVr?oc=5",
-      "publisher": "Facebook",
-      "date": "2026-12-17",
-      "topics": [
-        "impeachment"
-      ],
-      "people": [
-        "sara-duterte",
-        "robin-padilla"
-      ],
-      "feed": "gn-impeachment",
-      "found": "2026-12-18T01:32:23+00:00"
-    },
-    {
-      "id": "21389250cf5f",
-      "title": "Sara Duterte: Impeachment court votes to oust Philippine vice-president",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kMHhhWkVueHRmR0NLSUV1TUZlQk5LSFhzb1FWRXRSZTNhcHlaaUFlMUtQLW0wTEkxblVsa2lKeWxYT21zdFFZbHc4OWVsMUNhQnE2VERiYXdlV0U?oc=5",
-      "publisher": "BBC",
       "date": "2026-12-17",
       "topics": [
         "impeachment"
